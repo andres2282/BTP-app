@@ -1,0 +1,3120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#000000" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>BULLTOKEN PRIME — Sports Token 🔥</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Russo+One&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #000000;
+    --black-2: #1a0a00;
+    --black-3: #2b1200;
+    --red-dark: #7a2e00;        /* naranja oscuro fuego */
+    --red: #e8590c;             /* naranja fuego principal */
+    --red-bright: #ff7518;      /* naranja brillante llama */
+    --gold: #d97706;            /* ámbar */
+    --gold-bright: #fbbf24;     /* dorado llama */
+    --gold-pale: #fcd34d;       /* dorado pálido */
+    --white: #fff4e6;
+    --dim: #a87c52;
+    /* Colores de rareza (mantener variados) */
+    --r-comun: #d4d4d4;
+    --r-rural: #84cc16;
+    --r-bravo: #fb923c;
+    --r-hierro: #94a3b8;
+    --r-salvaje: #a855f7;
+    --r-alfa: #facc15;
+    --r-legendario: #c084fc;
+    --r-celestial: #38bdf8;
+    --r-titan: #ef4444;
+    --r-supremo: #fbbf24;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #000000 !important;
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+  body {
+    background:
+      radial-gradient(ellipse at top, rgba(232,89,12,0.20), transparent 50%),
+      radial-gradient(ellipse at bottom, rgba(255,117,24,0.18), transparent 60%),
+      #000000 !important;
+    background-attachment: fixed;
+  }
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background:
+      radial-gradient(circle at 20% 95%, rgba(255,117,24,0.18), transparent 38%),
+      radial-gradient(circle at 80% 98%, rgba(232,89,12,0.15), transparent 42%),
+      radial-gradient(circle at 50% 100%, rgba(251,191,36,0.12), transparent 48%);
+    pointer-events: none; z-index: 0;
+    animation: emberGlow 6s ease-in-out infinite;
+  }
+  @keyframes emberGlow {
+    0%, 100% { opacity: 0.7; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.04); }
+  }
+  #app-wrapper {
+    background: #000000;
+    min-height: 100vh;
+    min-height: 100dvh;
+    position: relative;
+  }
+  .container {
+    position: relative; z-index: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 12px 90px;
+  }
+
+  /* TOP HEADER tipo Grow Ville estilo meme verde/amarillo */
+  .top-header {
+    background: linear-gradient(135deg, var(--red) 0%, #c2410c 50%, var(--red-dark) 100%);
+    border-radius: 24px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 16px rgba(232,89,12,0.5), inset 0 1px 0 rgba(251,191,36,0.3);
+    position: relative;
+  }
+  .top-header::after {
+    content: '🔥 PRIME';
+    position: absolute;
+    top: -10px; right: 14px;
+    background: var(--gold-bright);
+    color: var(--black);
+    font-family: 'Anton', sans-serif;
+    font-size: 10px;
+    padding: 3px 8px;
+    letter-spacing: 1.5px;
+    border-radius: 22px;
+    transform: rotate(-3deg);
+    box-shadow: 2px 2px 0 var(--black);
+  }
+  .top-logo-block {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .lang-btn {
+    background: var(--black);
+    border: 2px solid var(--gold-bright);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    transition: all 0.2s;
+    padding: 0;
+  }
+  .lang-btn:hover { transform: scale(1.1) rotate(10deg); }
+  .lang-btn:active { transform: scale(0.95); }
+  .top-logo {
+    display: flex; align-items: center; gap: 8px;
+  }
+  .top-bull {
+    font-size: 32px;
+    filter: drop-shadow(0 2px 8px rgba(255,117,24,0.6));
+    animation: bullPulse 3s infinite;
+    line-height: 1;
+  }
+  .top-bull img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--gold-bright);
+    box-shadow: 0 0 14px rgba(255,117,24,0.6);
+    display: block;
+  }
+  @keyframes bullPulse {
+    0%,100% { transform: scale(1) rotate(0); }
+    50% { transform: scale(1.08) rotate(-3deg); }
+  }
+  .top-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    color: var(--white);
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 var(--black);
+  }
+  .top-wallet {
+    background: rgba(0,0,0,0.5);
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    padding: 6px 10px;
+    display: flex; align-items: center; gap: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+  }
+  .top-wallet-icon { font-size: 14px; }
+  .top-wallet-info { line-height: 1.2; }
+  .top-wallet-name { color: var(--gold-bright); font-weight: 700; }
+  .top-wallet-addr { color: var(--gold-pale); font-size: 9px; }
+
+  /* SALDO BAR */
+  .saldo-bar {
+    background: linear-gradient(135deg, var(--black-2) 0%, rgba(232,89,12,0.1) 50%, var(--black-2) 100%);
+    border: 2px solid var(--gold);
+    border-radius: 28px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    display: flex; align-items: center; gap: 10px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 14px rgba(232,89,12,0.15), inset 0 1px 0 rgba(251,191,36,0.1);
+    position: relative;
+    overflow: hidden;
+  }
+  .saldo-bar::before {
+    content: '';
+    position: absolute;
+    top: -20px; right: -20px;
+    width: 80px; height: 80px;
+    background: radial-gradient(circle, rgba(251,191,36,0.2), transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .saldo-label {
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    color: var(--gold-pale);
+    letter-spacing: 2px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .saldo-amount {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    color: var(--gold-bright);
+    letter-spacing: 1px;
+    margin-left: auto;
+  }
+  .saldo-amount small { color: var(--white); font-size: 12px; margin-left: 4px; }
+  .saldo-usd {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--dim);
+    width: 100%;
+    text-align: right;
+  }
+
+  /* BARRA SALDO REAL DE WALLET */
+  .wallet-balance-bar {
+    background: linear-gradient(135deg, var(--black-2), rgba(132,204,22,0.06));
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: inset 0 1px 0 rgba(251,191,36,0.15);
+  }
+  .wb-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--gold-pale);
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+  }
+  .wb-addr {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--dim);
+  }
+  .wb-right { display: flex; align-items: center; gap: 8px; }
+  .wb-amount {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    color: var(--gold-bright);
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px rgba(251,191,36,0.4);
+  }
+  .wb-refresh {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 2px solid var(--black);
+    border-radius: 10px;
+    width: 34px; height: 34px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.4s;
+  }
+  .wb-refresh:active { transform: rotate(360deg); }
+
+
+  .sub-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .sub-tab {
+    background: linear-gradient(135deg, var(--black-2), rgba(232,89,12,0.05));
+    border: 2px solid var(--red-dark);
+    border-radius: 24px;
+    padding: 14px 8px;
+    font-family: 'Anton', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    color: var(--dim);
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    line-height: 1.2;
+  }
+  .sub-tab .sub-icon { display: block; font-size: 22px; margin-bottom: 4px; transition: transform 0.3s; }
+  .sub-tab:hover .sub-icon { transform: scale(1.15); }
+  .sub-tab.active {
+    background: linear-gradient(135deg, var(--red), #c2410c);
+    border-color: var(--gold-bright);
+    color: var(--gold-bright);
+    box-shadow: 0 6px 18px rgba(232,89,12,0.5), inset 0 1px 0 rgba(251,191,36,0.3);
+    transform: translateY(-2px);
+  }
+  .sub-content { display: none; }
+  .sub-content.active { display: block; animation: fadeIn 0.2s; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  /* SECTION HEADER */
+  .sec-header {
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .sec-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 26px;
+    color: var(--gold-bright);
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 0 var(--black), 4px 4px 0 var(--red-dark);
+  }
+  .sec-subtitle {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    color: var(--gold-pale);
+    font-size: 13px;
+    margin-top: 4px;
+  }
+
+  /* STATS GRID */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .stat-card {
+    background: linear-gradient(145deg, var(--black-2), rgba(232,89,12,0.06));
+    border: 2px solid var(--red-dark);
+    border-radius: 26px;
+    padding: 20px 14px;
+    text-align: center;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 80px; height: 80px;
+    background: radial-gradient(circle, rgba(251,191,36,0.15), transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .stat-card:hover { transform: translateY(-3px); border-color: var(--gold); box-shadow: 0 8px 20px rgba(232,89,12,0.2); }
+  .stat-num {
+    font-family: 'Anton', sans-serif;
+    font-size: 34px;
+    color: var(--gold-bright);
+    line-height: 1;
+    text-shadow: 2px 2px 0 var(--black);
+  }
+  .stat-num.big { font-size: 26px; }
+  .stat-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-pale);
+    margin-top: 6px;
+    letter-spacing: 1px;
+  }
+
+  /* COLECCIÓN */
+  .coleccion-box {
+    background: var(--black-2);
+    border: 2px solid var(--red-dark);
+    border-radius: 22px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .coleccion-title {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    color: var(--gold-bright);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+  .col-row {
+    display: grid;
+    grid-template-columns: 32px 1fr 50px 80px;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--red-dark);
+  }
+  .col-row:last-child { border: none; }
+  .col-emoji { font-size: 22px; text-align: center; }
+  .col-name {
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+  .col-count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--gold-bright);
+    font-weight: 700;
+    text-align: center;
+  }
+  .col-rate {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-pale);
+    text-align: right;
+  }
+
+  /* COSECHA */
+  .cosecha-card {
+    background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 50%, var(--black) 100%);
+    border: 3px solid var(--gold-bright);
+    border-radius: 26px;
+    padding: 18px;
+    margin-bottom: 14px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(232,89,12,0.5);
+  }
+  .cosecha-card::before {
+    content: '🐂';
+    position: absolute;
+    top: -10px; left: 12px;
+    font-size: 28px;
+    transform: rotate(-15deg);
+  }
+  .cosecha-card::after {
+    content: '💰 LIVE';
+    position: absolute;
+    top: -8px; right: 12px;
+    background: var(--gold-bright);
+    color: var(--black);
+    font-family: 'Anton', sans-serif;
+    font-size: 10px;
+    padding: 3px 9px;
+    letter-spacing: 1.5px;
+    border-radius: 22px;
+    animation: blink 1.4s infinite;
+  }
+  @keyframes blink { 50% { opacity: 0.55; } }
+  .cosecha-title {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    color: var(--gold-bright);
+    letter-spacing: 3px;
+    margin: 10px 0 6px;
+  }
+  .cosecha-amount {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(36px, 11vw, 56px);
+    color: var(--gold-bright);
+    line-height: 1;
+    text-shadow: 0 0 18px rgba(251,191,36,0.6), 3px 3px 0 var(--red-dark);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 4px;
+  }
+  .cosecha-amount.tick { animation: tickFlash 0.15s; }
+  @keyframes tickFlash {
+    50% { color: var(--white); text-shadow: 0 0 24px var(--white), 3px 3px 0 var(--red-dark); }
+  }
+  .cosecha-usd {
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+  .cosecha-usd b { color: var(--gold-bright); }
+  .cosecha-btn {
+    width: 100%;
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 3px solid var(--black);
+    border-radius: 20px;
+    padding: 14px;
+    font-family: 'Anton', sans-serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--red-dark);
+    transition: all 0.1s;
+  }
+  .cosecha-btn:hover:not(:disabled) { transform: translate(-1px,-1px); box-shadow: 5px 5px 0 var(--red-dark); background: var(--gold-pale); }
+  .cosecha-btn:active:not(:disabled) { transform: translate(4px,4px); box-shadow: 0 0 0 var(--red-dark); }
+  .cosecha-btn:disabled {
+    background: linear-gradient(135deg, var(--red-dark), var(--black));
+    color: var(--gold-pale);
+    cursor: not-allowed;
+    box-shadow: 2px 2px 0 var(--black);
+    opacity: 0.9;
+  }
+
+  /* COUNTDOWN */
+  .countdown {
+    display: flex; justify-content: center; gap: 4px;
+    margin: 10px 0;
+  }
+  .cd-unit {
+    background: var(--black);
+    border: 2px solid var(--gold-bright);
+    border-radius: 22px;
+    padding: 6px 2px;
+    min-width: 48px;
+    text-align: center;
+  }
+  .cd-num {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    color: var(--gold-bright);
+    line-height: 1;
+    text-shadow: 0 0 10px rgba(251,191,36,0.5);
+  }
+  .cd-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    color: var(--gold-pale);
+    margin-top: 2px;
+    letter-spacing: 1px;
+  }
+  .cd-sep {
+    font-family: 'Anton', sans-serif;
+    font-size: 20px;
+    color: var(--gold-bright);
+    align-self: center;
+    margin-top: -8px;
+    animation: blink 1s infinite;
+  }
+
+  /* TOROS DEL JARDÍN */
+  .toros-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .toro-card {
+    background: linear-gradient(180deg, var(--black-3), var(--black));
+    border: 2px solid var(--rarity-color);
+    border-radius: 22px;
+    padding: 12px;
+    position: relative;
+    overflow: hidden;
+  }
+  .toro-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 3px;
+    background: var(--rarity-color);
+    box-shadow: 0 0 10px var(--rarity-color);
+  }
+  .toro-emoji {
+    font-size: 46px;
+    text-align: center;
+    margin: 6px 0;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.6));
+  }
+  .toro-card.energy-low .toro-emoji { filter: grayscale(0.7); opacity: 0.65; }
+  .toro-name {
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    text-align: center;
+    color: var(--gold-bright);
+    letter-spacing: 1px;
+  }
+  .rarity-tag {
+    display: block;
+    width: fit-content;
+    margin: 4px auto;
+    background: var(--rarity-color);
+    color: var(--black);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    padding: 2px 8px;
+    font-weight: 700;
+    border-radius: 3px;
+  }
+  .toro-rate {
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-bright);
+    margin: 4px 0;
+  }
+  .energy-bar {
+    background: var(--black);
+    border: 1px solid var(--red-dark);
+    height: 8px;
+    border-radius: 4px;
+    margin: 6px 0;
+    overflow: hidden;
+  }
+  .energy-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--red-bright), var(--gold-bright));
+    transition: width 0.4s;
+  }
+  .energy-fill.low { background: var(--red); }
+  .energy-fill.critical { background: var(--red-dark); animation: pulse 0.8s infinite; }
+  @keyframes pulse { 50% { opacity: 0.5; } }
+  .energy-label {
+    display: flex; justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    color: var(--gold-pale);
+    letter-spacing: 1px;
+  }
+  .energy-label b { color: var(--white); }
+  .feed-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    margin-top: 6px;
+  }
+  .feed-btn {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 2px solid var(--red);
+    border-radius: 22px;
+    padding: 6px 4px;
+    font-family: 'Anton', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+  }
+  .feed-btn:disabled { background: var(--black-2); color: var(--dim); border-color: var(--red-dark); cursor: not-allowed; }
+  .copy-stamp {
+    position: absolute;
+    top: 6px; right: 6px;
+    background: var(--gold-bright);
+    color: var(--black);
+    font-family: 'Anton', sans-serif;
+    font-size: 10px;
+    padding: 2px 7px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 0 var(--red);
+  }
+
+  /* TIENDA - SOBRES */
+  .pack-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .pack-card {
+    background: linear-gradient(180deg, var(--pack-bg-1), var(--pack-bg-2));
+    border: 3px solid var(--pack-border);
+    border-radius: 28px;
+    padding: 16px 12px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    overflow: hidden;
+  }
+  .pack-card:hover { transform: translateY(-6px) rotate(-1deg); box-shadow: 0 12px 28px rgba(0,0,0,0.5); }
+  .pack-card::before {
+    content: '';
+    position: absolute; top: -10%; left: -10%; right: -10%; height: 70%;
+    background: var(--pack-glow);
+    opacity: 0.18;
+    pointer-events: none;
+    border-radius: 50%;
+    filter: blur(24px);
+  }
+  .pack-bull-img {
+    text-align: center;
+    font-size: 70px;
+    line-height: 1;
+    margin: 8px 0;
+    filter: drop-shadow(0 0 14px var(--pack-glow));
+  }
+  .pack-brand {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    color: var(--white);
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 var(--black);
+  }
+  .pack-name {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    color: var(--pack-border);
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 var(--black);
+    margin-top: 4px;
+  }
+  .pack-random-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--red);
+    color: var(--white);
+    border-radius: 50%;
+    width: 48px; height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 8px;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+    text-align: center;
+    border: 2px solid var(--gold-bright);
+    box-shadow: 0 0 10px rgba(255,117,24,0.5);
+    transform: rotate(8deg);
+  }
+  .pack-prices {
+    text-align: center;
+    margin-top: 10px;
+  }
+  .pack-price-old {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--dim);
+    text-decoration: line-through;
+    display: inline-block;
+    margin-right: 6px;
+  }
+  .pack-price-new {
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    color: var(--gold-bright);
+    letter-spacing: 1px;
+  }
+  .pack-price-unit {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-pale);
+    margin-left: 2px;
+  }
+  .pack-buy {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 2px solid var(--black);
+    border-radius: 26px;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--red);
+    transition: all 0.1s;
+  }
+  .pack-buy:hover:not(:disabled) { background: var(--gold-pale); transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--red); }
+  .pack-buy:active:not(:disabled) { transform: translate(3px,3px); box-shadow: 0 0 0 var(--red); }
+  .pack-buy:disabled { background: var(--black-3); color: var(--dim); cursor: not-allowed; box-shadow: 1px 1px 0 var(--black); border-color: var(--red-dark); }
+
+  .pack-probs {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--pack-border);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    line-height: 1.5;
+    color: var(--gold-pale);
+  }
+  .pack-probs div { display: flex; justify-content: space-between; }
+  .pack-probs b { color: var(--white); }
+
+  /* FUSIÓN */
+  .fusion-row {
+    background: var(--black-2);
+    border: 2px solid var(--red-dark);
+    border-radius: 22px;
+    padding: 14px;
+    margin-bottom: 10px;
+  }
+  .fusion-flow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .fusion-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Anton', sans-serif;
+    font-size: 15px;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+  .fusion-emoji { font-size: 24px; }
+  .fusion-arrow {
+    font-size: 20px;
+    color: var(--gold-bright);
+    text-shadow: 0 0 8px rgba(251,191,36,0.5);
+  }
+  .fusion-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-pale);
+  }
+  .fusion-meta b { color: var(--gold-bright); }
+  .fusion-meta .available { color: var(--red-bright); }
+  .fusion-meta .available.ok { color: #4ade80; }
+  .fusion-btn {
+    background: var(--red);
+    color: var(--white);
+    border: 2px solid var(--gold-bright);
+    border-radius: 26px;
+    padding: 8px 18px;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+  }
+  .fusion-btn:hover:not(:disabled) { background: var(--red-bright); }
+  .fusion-btn:disabled { background: var(--black-3); border-color: var(--red-dark); color: var(--dim); cursor: not-allowed; }
+
+  .help-box {
+    background: var(--black-2);
+    border: 2px dashed var(--gold);
+    border-radius: 20px;
+    padding: 14px;
+    margin-top: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--gold-pale);
+    line-height: 1.6;
+  }
+  .help-box b { color: var(--gold-bright); font-family: 'Anton', sans-serif; font-size: 13px; letter-spacing: 1.5px; display: block; margin-bottom: 6px; }
+
+  /* SWAP */
+  .swap-card {
+    background: linear-gradient(180deg, var(--black-3), var(--black));
+    border: 3px solid var(--gold-bright);
+    border-radius: 28px;
+    padding: 22px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 28px rgba(232,89,12,0.25);
+    position: relative;
+  }
+  .swap-row {
+    background: var(--black-2);
+    border: 2px solid var(--red-dark);
+    border-radius: 22px;
+    padding: 14px;
+    margin-bottom: 8px;
+    transition: border-color 0.2s;
+  }
+  .swap-row:focus-within { border-color: var(--gold-bright); }
+  .swap-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--gold-pale);
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+    display: flex; justify-content: space-between;
+  }
+  .swap-input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .swap-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: var(--gold-bright);
+    font-family: 'Anton', sans-serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    outline: none;
+    width: 100%;
+    min-width: 0;
+  }
+  .swap-input::placeholder { color: var(--dim); }
+  .swap-token {
+    background: linear-gradient(135deg, var(--red), #c2410c);
+    border: 2px solid var(--gold-bright);
+    border-radius: 16px;
+    padding: 8px 14px;
+    display: flex; align-items: center; gap: 6px;
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    color: var(--white);
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 var(--black);
+  }
+  .swap-token-icon { font-size: 18px; }
+  .swap-arrow {
+    text-align: center;
+    margin: -4px 0;
+    position: relative;
+    z-index: 2;
+  }
+  .swap-arrow-btn {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 3px solid var(--black);
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+  }
+  .swap-arrow-btn:hover { transform: rotate(180deg); }
+  .swap-rate {
+    background: var(--black-2);
+    border-radius: 16px;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-pale);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .swap-rate b { color: var(--gold-bright); }
+  .swap-action-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+    color: var(--black);
+    border: 3px solid var(--black);
+    border-radius: 22px;
+    padding: 16px;
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 4px 4px 0 var(--red-dark);
+    transition: all 0.1s;
+  }
+  .swap-action-btn:hover:not(:disabled) { background: var(--gold-pale); transform: translate(-1px,-1px); box-shadow: 5px 5px 0 var(--red-dark); }
+  .swap-action-btn:disabled {
+    background: linear-gradient(135deg, var(--red-dark), var(--black));
+    color: var(--gold-pale);
+    cursor: not-allowed;
+    box-shadow: 2px 2px 0 var(--black);
+  }
+
+  .wallet-status {
+    background: var(--black-2);
+    border: 2px dashed var(--gold);
+    border-radius: 18px;
+    padding: 12px;
+    margin-bottom: 14px;
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--gold-pale);
+  }
+  .wallet-status.connected { border-color: #4ade80; color: #4ade80; }
+  .connect-wallet-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--red), #c2410c);
+    color: var(--white);
+    border: 3px solid var(--gold-bright);
+    border-radius: 22px;
+    padding: 14px;
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--black);
+    margin-bottom: 14px;
+  }
+  .connect-wallet-btn:hover { transform: translate(-1px,-1px); box-shadow: 5px 5px 0 var(--black); }
+
+  /* INVITAR */
+  .invite-hero {
+    background: linear-gradient(135deg, var(--red) 0%, #c2410c 50%, var(--black-2) 100%);
+    border: 3px solid var(--gold-bright);
+    border-radius: 28px;
+    padding: 22px 18px;
+    text-align: center;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 28px rgba(232,89,12,0.4);
+    position: relative;
+    overflow: hidden;
+  }
+  .invite-hero::before {
+    content: '💸';
+    position: absolute;
+    top: -20px; right: -10px;
+    font-size: 90px;
+    opacity: 0.15;
+    transform: rotate(15deg);
+  }
+  .invite-title {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(24px, 6vw, 32px);
+    color: var(--gold-bright);
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0 var(--black);
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .invite-subtitle {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    color: var(--white);
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .invite-rewards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 14px 0;
+  }
+  .reward-card {
+    background: rgba(0,0,0,0.55);
+    border: 2px solid var(--gold-bright);
+    border-radius: 18px;
+    padding: 12px 10px;
+    text-align: center;
+  }
+  .reward-card .r-num {
+    font-family: 'Anton', sans-serif;
+    font-size: 28px;
+    color: var(--gold-bright);
+    line-height: 1;
+    text-shadow: 0 0 10px var(--gold-bright);
+  }
+  .reward-card .r-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--gold-pale);
+    margin-top: 4px;
+    letter-spacing: 1px;
+  }
+  .invite-code-box {
+    background: var(--black);
+    border: 3px dashed var(--gold-bright);
+    border-radius: 22px;
+    padding: 16px;
+    margin: 14px 0;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .invite-code-box:hover { transform: scale(1.02); box-shadow: 0 0 24px rgba(251,191,36,0.3); }
+  .invite-code-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--gold-pale);
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+  .invite-code {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(28px, 8vw, 42px);
+    color: var(--gold-bright);
+    letter-spacing: 4px;
+    line-height: 1;
+    text-shadow: 0 0 14px var(--gold-bright);
+    word-break: break-all;
+  }
+  .invite-tap {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--white);
+    margin-top: 6px;
+    letter-spacing: 1.5px;
+  }
+  .share-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .share-btn {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 2px solid var(--black);
+    border-radius: 18px;
+    padding: 10px 8px;
+    font-family: 'Anton', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--red-dark);
+    transition: all 0.1s;
+  }
+  .share-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--red-dark); }
+
+  .redeem-box {
+    background: var(--black-2);
+    border: 2px solid var(--red-dark);
+    border-radius: 22px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .redeem-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    color: var(--gold-bright);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .redeem-row {
+    display: flex; gap: 8px; flex-wrap: wrap;
+  }
+  .redeem-input {
+    flex: 1; min-width: 180px;
+    background: var(--black);
+    border: 2px solid var(--gold);
+    color: var(--white);
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .redeem-input:focus { outline: none; border-color: var(--gold-bright); }
+  .redeem-btn {
+    background: var(--red);
+    color: var(--white);
+    border: 2px solid var(--gold-bright);
+    border-radius: 14px;
+    padding: 10px 18px;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+  }
+
+  .invite-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .friends-list {
+    background: var(--black-2);
+    border: 2px solid var(--gold);
+    border-radius: 22px;
+    padding: 14px;
+  }
+  .friend-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4px;
+    border-bottom: 1px dashed var(--red-dark);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+  }
+  .friend-row:last-child { border: none; }
+  .friend-name { color: var(--gold-pale); }
+  .friend-earned { color: var(--gold-bright); font-family: 'Anton', sans-serif; font-size: 14px; }
+  .ranking-controls {
+    display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;
+  }
+  .name-input {
+    flex: 1; min-width: 180px;
+    background: var(--black-2);
+    border: 2px solid var(--red);
+    color: var(--white);
+    padding: 10px 14px;
+    border-radius: 26px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+  }
+  .name-input:focus { outline: none; border-color: var(--gold-bright); }
+  .save-btn {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 2px solid var(--black);
+    border-radius: 26px;
+    padding: 10px 22px;
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--red);
+  }
+  .leaderboard {
+    background: var(--black-2);
+    border: 2px solid var(--gold-bright);
+    border-radius: 22px;
+    overflow: hidden;
+  }
+  .lb-row {
+    display: grid;
+    grid-template-columns: 44px 1fr 110px;
+    gap: 8px; align-items: center;
+    padding: 12px 14px;
+    border-bottom: 1px dashed var(--red-dark);
+  }
+  .lb-row:last-child { border: none; }
+  .lb-row.you { background: rgba(251,191,36,0.12); }
+  .lb-rank {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px; color: var(--gold-bright); text-align: center;
+  }
+  .lb-row:nth-child(1) .lb-rank { font-size: 26px; text-shadow: 0 0 12px var(--gold-bright); }
+  .lb-row:nth-child(2) .lb-rank { color: #c0c0c0; }
+  .lb-row:nth-child(3) .lb-rank { color: #cd7f32; }
+  .lb-name { font-family: 'Anton', sans-serif; font-size: 14px; color: var(--white); letter-spacing: 1px; }
+  .lb-score { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold-bright); text-align: right; font-weight: 700; }
+
+  /* BOTTOM NAV — estilo orgánico, scrolleable */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: linear-gradient(180deg, var(--red) 0%, #c2410c 50%, var(--red-dark) 100%);
+    border-top: 3px solid var(--gold-bright);
+    border-radius: 32px 32px 0 0;
+    padding: 10px 8px 18px;
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    z-index: 50;
+    box-shadow: 0 -6px 24px rgba(232,89,12,0.4), inset 0 1px 0 rgba(251,191,36,0.3);
+    -webkit-overflow-scrolling: touch;
+  }
+  .bottom-nav::-webkit-scrollbar { display: none; }
+  .nav-btn {
+    flex: 0 0 auto;
+    min-width: 68px;
+    background: transparent;
+    border: none;
+    color: var(--gold-pale);
+    cursor: pointer;
+    text-align: center;
+    padding: 8px 6px;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 20px;
+  }
+  .nav-btn.active {
+    background: rgba(0,0,0,0.5);
+    color: var(--gold-bright);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+  .nav-btn:hover:not(.active) { transform: translateY(-1px); }
+  .nav-icon { font-size: 24px; display: block; line-height: 1; margin-bottom: 3px; transition: transform 0.3s; }
+  .nav-btn.active .nav-icon { transform: scale(1.15); }
+  .nav-label {
+    font-family: 'Anton', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .view { display: none; }
+  .view.active { display: block; animation: fadeIn 0.25s; }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    top: 16px; left: 50%;
+    transform: translateX(-50%) translateY(-150px);
+    background: var(--gold-bright);
+    color: var(--black);
+    padding: 14px 22px;
+    border-radius: 20px;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.7), 4px 4px 0 var(--red);
+    border: 2px solid var(--black);
+    z-index: 999;
+    transition: transform 0.3s;
+    max-width: 90%;
+    text-align: center;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  /* PACK OPENING MODAL */
+  .pack-modal {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.95);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+  }
+  .pack-modal.show { display: flex; }
+  .pack-modal-content {
+    text-align: center;
+    max-width: 360px;
+    width: 100%;
+  }
+  .pack-stage {
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    color: var(--gold-pale);
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+    min-height: 24px;
+  }
+  .pack-visual {
+    font-size: 100px;
+    margin: 20px 0;
+    filter: drop-shadow(0 0 30px var(--reveal-glow, var(--gold-bright)));
+    animation: revealSpin 1s ease;
+  }
+  @keyframes revealSpin {
+    0% { transform: scale(0) rotate(-180deg); opacity: 0; }
+    100% { transform: scale(1) rotate(0); opacity: 1; }
+  }
+  .pack-shake { animation: shake 0.5s infinite; }
+  @keyframes shake {
+    0%,100% { transform: rotate(0); }
+    25% { transform: rotate(-8deg); }
+    75% { transform: rotate(8deg); }
+  }
+  .pack-explode {
+    animation: explode 0.8s ease;
+  }
+  @keyframes explode {
+    0% { transform: scale(1); filter: brightness(1); }
+    50% { transform: scale(1.5); filter: brightness(3); }
+    100% { transform: scale(0); filter: brightness(5); }
+  }
+  .reveal-name {
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    color: var(--reveal-color, var(--gold-bright));
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px var(--reveal-glow, var(--gold-bright)), 3px 3px 0 var(--black);
+    margin-bottom: 8px;
+  }
+  .reveal-rarity {
+    display: inline-block;
+    background: var(--reveal-color, var(--gold-bright));
+    color: var(--black);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    padding: 4px 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    border-radius: 4px;
+    margin-bottom: 14px;
+  }
+  .reveal-stats {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--gold-pale);
+    margin-bottom: 16px;
+  }
+  .reveal-stats b { color: var(--gold-bright); }
+  .pack-close {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 3px solid var(--black);
+    border-radius: 26px;
+    padding: 12px 28px;
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--red);
+  }
+
+  /* IMG STYLES dentro de contenedores */
+  .toro-emoji img {
+    width: 100%;
+    max-width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 14px;
+    transition: transform 0.3s;
+  }
+  .toro-card:hover .toro-emoji img { transform: scale(1.08) rotate(-2deg); }
+  .pack-bull-img img {
+    width: 100%;
+    max-width: 130px;
+    height: 140px;
+    object-fit: contain;
+    border-radius: 14px;
+    margin: 0 auto;
+    display: block;
+    transition: transform 0.3s;
+  }
+  .pack-card:hover .pack-bull-img img { transform: scale(1.05); }
+  .col-emoji img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+  .fusion-emoji img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    border-radius: 8px;
+    vertical-align: middle;
+  }
+  .pack-visual img {
+    width: 220px;
+    height: 240px;
+    object-fit: contain;
+    border-radius: 24px;
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.6));
+  }
+  .pack-visual { line-height: 1; }
+
+  @media (max-width: 600px) {
+    .toro-emoji img { max-width: 64px; height: 64px; }
+    .pack-bull-img img { max-width: 110px; height: 120px; }
+    .pack-visual img { width: 180px; height: 200px; }
+    .pack-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .pack-bull-img { font-size: 56px; }
+    .pack-name { font-size: 18px; }
+    .pack-brand { font-size: 12px; }
+    .toros-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+<script type="module">
+  import { MiniKit } from 'https://cdn.jsdelivr.net/npm/@worldcoin/minikit-js/+esm';
+  try {
+    MiniKit.install('app_41af02a5659ff3d0e8206bc2dba546b1');
+    window._MiniKit = MiniKit;
+    console.log('MiniKit listo:', MiniKit.isInstalled && MiniKit.isInstalled());
+  } catch(e) { console.log('MiniKit install error:', e.message); }
+</script>
+</head>
+<body>
+<!-- PANTALLA DE BIENVENIDA / VERIFICACIÓN -->
+<div id="welcome-screen" style="position:fixed;inset:0;z-index:9999;background:radial-gradient(ellipse at top,rgba(232,89,12,0.3),transparent 55%),radial-gradient(ellipse at bottom,rgba(255,117,24,0.25),transparent 60%),#000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 24px;text-align:center;overflow-y:auto">
+  <div style="max-width:420px;width:100%">
+    <img src="https://raw.githubusercontent.com/andres2282/BTP-imagenes/main/logo.png" alt="BullToken Prime" onerror="this.outerHTML='<div style=&quot;font-size:90px&quot;>🔥🐂</div>'" style="width:180px;height:180px;object-fit:contain;border-radius:50%;border:3px solid #fbbf24;box-shadow:0 0 40px rgba(255,117,24,0.7);margin-bottom:20px;animation:bullPulse 3s infinite" />
+
+    <h1 style="font-family:'Anton',sans-serif;font-size:clamp(32px,9vw,46px);color:#fbbf24;letter-spacing:2px;line-height:1;text-shadow:3px 3px 0 #000,6px 6px 0 #7a2e00;margin-bottom:6px">BULLTOKEN<br>PRIME</h1>
+    <div style="font-family:'DM Serif Display',serif;font-style:italic;color:#fcd34d;font-size:16px;margin-bottom:28px">🔥 Sports Token 🔥</div>
+
+    <div style="background:rgba(0,0,0,0.5);border:2px solid #7a2e00;border-radius:20px;padding:18px;margin-bottom:24px;font-family:'JetBrains Mono',monospace;font-size:13px;color:#fcd34d;line-height:1.7">
+      <b style="color:#fbbf24;font-family:'Anton',sans-serif;font-size:16px;letter-spacing:1px;display:block;margin-bottom:8px">🐂 CRÍA · GANA · GOBIERNA</b>
+      <span id="welcome-desc">Cría toros únicos, genera $BTP cada día y construye tu rancho ganadero más poderoso del protocolo.</span>
+    </div>
+
+    <button id="verify-btn" style="width:100%;background:linear-gradient(135deg,#e8590c,#c2410c,#7a2e00);color:#fff;border:3px solid #fbbf24;border-radius:22px;padding:18px;font-family:'Anton',sans-serif;font-size:20px;letter-spacing:2px;cursor:pointer;box-shadow:0 6px 24px rgba(232,89,12,0.6),4px 4px 0 #000;transition:all 0.15s">
+      <span id="verify-btn-text">🌍 VERIFICAR CON WORLD ID</span>
+    </button>
+
+    <div id="verify-status" style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#fcd34d;min-height:20px"></div>
+
+    <div style="margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#a87c52;line-height:1.6">
+      🔒 <span id="welcome-foot">Verificación obligatoria con World ID para confirmar que eres un humano único. Tus datos están protegidos.</span>
+    </div>
+  </div>
+</div>
+
+<div id="app-wrapper" style="display:none">
+<div class="container">
+
+  <!-- TOP HEADER -->
+  <div class="top-header">
+    <div class="top-logo-block">
+      <button class="lang-btn" id="lang-btn" title="Cambiar idioma">🇪🇸</button>
+      <div class="top-logo">
+        <div class="top-bull"><img src="https://raw.githubusercontent.com/andres2282/BTP-imagenes/main/logo.png" alt="logo" onerror="this.outerHTML='🔥🐂'" /></div>
+        <div class="top-title">BullToken<span style="display:block;font-size:0.5em;letter-spacing:3px;color:var(--gold-pale)">PRIME</span></div>
+      </div>
+    </div>
+    <div class="top-wallet">
+      <span class="top-wallet-icon">👛</span>
+      <div class="top-wallet-info">
+        <div class="top-wallet-name" id="wallet-name">ganadero1</div>
+        <div class="top-wallet-addr">0xBT...P420</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SALDO -->
+  <div class="saldo-bar">
+    <div class="saldo-label">🎮 <span data-i18n="game_balance">BTP DEL JUEGO:</span></div>
+    <div class="saldo-amount" id="balance">1,000<small>$BTP</small></div>
+    <div class="saldo-usd" id="balance-usd">≈ $0.0060 USD</div>
+  </div>
+
+  <!-- SALDO REAL DE WALLET -->
+  <div class="wallet-balance-bar" id="wallet-balance-bar">
+    <div class="wb-left">
+      <div class="wb-label">👛 <span data-i18n="wallet_balance">BTP EN WALLET</span></div>
+      <div class="wb-addr" id="wb-addr">—</div>
+    </div>
+    <div class="wb-right">
+      <div class="wb-amount" id="wallet-balance">—</div>
+      <button class="wb-refresh" id="wb-refresh" title="Actualizar">🔄</button>
+    </div>
+  </div>
+
+  <!-- VIEW: INICIO -->
+  <section class="view active" id="view-inicio">
+    <div class="sub-tabs">
+      <button class="sub-tab active" data-sub="estad"><span class="sub-icon">📊</span><span data-i18n="my_stats">Mis<br>Estadísticas</span></button>
+      <button class="sub-tab" data-sub="clasif"><span class="sub-icon">🏆</span><span data-i18n="ranking">Clasificación</span></button>
+      <button class="sub-tab" data-sub="pvp"><span class="sub-icon">⚔️</span>PvP</button>
+    </div>
+
+    <!-- ESTADÍSTICAS -->
+    <div class="sub-content active" id="sub-estad">
+      <div class="sec-header">
+        <div class="sec-title">📊 <span data-i18n="my_stats_title">MIS ESTADÍSTICAS</span></div>
+        <div class="sec-subtitle" data-i18n="stats_subtitle">Resumen del rendimiento de tu rancho</div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-num" id="stat-total-toros">1</div><div class="stat-label" data-i18n="total_bulls">TOTAL DE TOROS</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-producing">1</div><div class="stat-label" data-i18n="producing">PRODUCIENDO</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-hungry">0</div><div class="stat-label" data-i18n="hungry">HAMBRIENTOS</div></div>
+        <div class="stat-card"><div class="stat-num big" id="stat-rate">5</div><div class="stat-label">$BTP/<span data-i18n="day">DÍA</span></div></div>
+      </div>
+
+      <div class="coleccion-box">
+        <div class="coleccion-title">🐂 <span data-i18n="collection">COLECCIÓN POR RAREZA</span></div>
+        <div id="coleccion-list"></div>
+      </div>
+    </div>
+
+    <!-- CLASIFICACIÓN -->
+    <div class="sub-content" id="sub-clasif">
+      <div class="sec-header">
+        <div class="sec-title">🏆 <span data-i18n="global_rank">RANKING GLOBAL</span></div>
+        <div class="sec-subtitle" data-i18n="rank_subtitle">Los mejores ganaderos del protocolo</div>
+      </div>
+      <div class="ranking-controls">
+        <input type="text" class="name-input" id="player-name" data-i18n-placeholder="your_name" placeholder="Tu nombre..." maxlength="20">
+        <button class="save-btn" id="save-score" data-i18n="publish">PUBLICAR</button>
+      </div>
+      <div class="leaderboard" id="leaderboard"></div>
+    </div>
+
+    <!-- PVP -->
+    <div class="sub-content" id="sub-pvp">
+      <div class="sec-header">
+        <div class="sec-title">⚔️ <span data-i18n="pvp_arena">PVP ARENA</span></div>
+        <div class="sec-subtitle" data-i18n="pvp_subtitle">Compite contra otros ganaderos</div>
+      </div>
+      <div style="text-align:center;padding:40px 20px;background:var(--black-2);border:2px dashed var(--gold);border-radius:24px">
+        <div style="font-size:64px;margin-bottom:16px">⚔️</div>
+        <div style="font-family:'Anton',sans-serif;font-size:24px;color:var(--gold-bright);letter-spacing:3px;margin-bottom:8px" data-i18n="coming_soon">PRÓXIMAMENTE</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold-pale);line-height:1.6" data-i18n="pvp_desc">
+          Pelea con tus toros contra otros<br>jugadores y gana $BTP
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW: TIENDA -->
+  <section class="view" id="view-tienda">
+    <div class="sec-header">
+      <div class="sec-title">🛒 <span data-i18n="shop_title">TIENDA DE SOBRES</span></div>
+      <div class="sec-subtitle" data-i18n="shop_subtitle">Compra sobres y descubre tu toro</div>
+    </div>
+    <div class="pack-grid" id="pack-grid"></div>
+
+    <div class="help-box">
+      <b>🎁 <span data-i18n="how_packs">¿CÓMO FUNCIONAN LOS SOBRES?</span></b>
+      <span data-i18n="how_packs_desc">Cada sobre contiene <b>1 toro aleatorio</b> según las probabilidades indicadas.<br>
+      Cuanto más raro el sobre, mejores posibilidades de obtener toros poderosos.</span><br><br>
+      <b>💰 <span data-i18n="distribution">DISTRIBUCIÓN DE LA COMPRA</span></b>
+      <span data-i18n="dist_desc">70% al Pool del contrato · 30% al Dev<br>
+      El Pool sustenta las recompensas diarias y crece con cada compra.</span>
+    </div>
+  </section>
+
+  <!-- VIEW: ESTABLO -->
+  <section class="view" id="view-establo">
+    <div class="sec-header">
+      <div class="sec-title">🐂 <span data-i18n="my_stable">MI ESTABLO</span></div>
+      <div class="sec-subtitle" id="establo-subtitle">0 toros · 0 produciendo</div>
+    </div>
+
+    <div class="cosecha-card">
+      <div class="cosecha-title">💰 <span data-i18n="live_harvest">COSECHA EN VIVO</span></div>
+      <div class="cosecha-amount" id="cosecha-amount">0.00</div>
+      <div class="cosecha-usd">≈ <b id="cosecha-usd">$0.00</b> USD · <b id="cosecha-rate">0</b> BTP/seg</div>
+      <div class="countdown">
+        <div class="cd-unit"><div class="cd-num" id="cd-hrs">00</div><div class="cd-label" data-i18n="hrs">Hrs</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit"><div class="cd-num" id="cd-min">00</div><div class="cd-label">Min</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit"><div class="cd-num" id="cd-sec">00</div><div class="cd-label" data-i18n="sec">Seg</div></div>
+      </div>
+      <button class="cosecha-btn" id="cosecha-btn">RECLAMAR 🤑</button>
+    </div>
+
+    <div style="background:var(--black-2);border:2px solid var(--gold);border-radius:24px;padding:12px;margin-bottom:14px;display:flex;justify-content:space-around;flex-wrap:wrap;gap:10px;font-family:'JetBrains Mono',monospace;font-size:13px">
+      <span style="color:var(--gold-pale)">🌾 <span data-i18n="common_short">Común</span>: <b id="inv-common" style="color:var(--gold-bright);font-size:18px;font-family:Anton,sans-serif">0</b></span>
+      <span style="color:var(--gold-pale)">⭐ Premium: <b id="inv-premium" style="color:var(--gold-bright);font-size:18px;font-family:Anton,sans-serif">0</b></span>
+      <button id="btn-buy-food" style="background:var(--gold-bright);color:var(--black);border:2px solid var(--black);border-radius:18px;padding:6px 14px;font-family:Anton,sans-serif;font-size:12px;letter-spacing:1.5px;cursor:pointer" data-i18n="buy_food">🍽️ COMPRAR ALIMENTO</button>
+    </div>
+
+    <div id="food-shop" style="display:none;background:var(--black-2);border:2px solid var(--gold);border-radius:24px;padding:14px;margin-bottom:14px">
+      <div style="font-family:Anton,sans-serif;font-size:16px;color:var(--gold-bright);letter-spacing:2px;margin-bottom:10px;text-align:center" data-i18n="buy_food">🍽️ COMPRAR ALIMENTO</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <button class="food-btn" data-food="common" data-qty="1" style="background:linear-gradient(135deg,var(--black-3),var(--red-dark));border:2px solid var(--gold-bright);border-radius:18px;padding:10px;color:var(--gold-pale);font-family:JetBrains Mono,monospace;cursor:pointer">
+          🌾 <span data-i18n="common_short">Común</span> ×1<br><b style="color:var(--gold-bright);font-family:Anton,sans-serif;font-size:14px">80 BTP</b>
+        </button>
+        <button class="food-btn" data-food="common" data-qty="5" style="background:linear-gradient(135deg,var(--black-3),var(--red-dark));border:2px solid var(--gold-bright);border-radius:18px;padding:10px;color:var(--gold-pale);font-family:JetBrains Mono,monospace;cursor:pointer">
+          🌾 <span data-i18n="common_short">Común</span> ×5<br><b style="color:var(--gold-bright);font-family:Anton,sans-serif;font-size:14px">400 BTP</b>
+        </button>
+        <button class="food-btn" data-food="premium" data-qty="1" style="background:linear-gradient(135deg,var(--black-2),var(--red));border:2px solid var(--gold-bright);border-radius:18px;padding:10px;color:var(--gold-pale);font-family:JetBrains Mono,monospace;cursor:pointer">
+          ⭐ Premium ×1<br><b style="color:var(--gold-bright);font-family:Anton,sans-serif;font-size:14px">180 BTP</b>
+        </button>
+        <button class="food-btn" data-food="premium" data-qty="5" style="background:linear-gradient(135deg,var(--black-2),var(--red));border:2px solid var(--gold-bright);border-radius:18px;padding:10px;color:var(--gold-pale);font-family:JetBrains Mono,monospace;cursor:pointer">
+          ⭐ Premium ×5<br><b style="color:var(--gold-bright);font-family:Anton,sans-serif;font-size:14px">900 BTP</b>
+        </button>
+      </div>
+      <div style="font-family:JetBrains Mono,monospace;font-size:10px;color:var(--gold-pale);text-align:center;margin-top:8px" data-i18n="food_desc">
+        Común: alimentar cada 12h · Premium: cada 24h
+      </div>
+    </div>
+
+    <div class="toros-grid" id="toros-grid"></div>
+  </section>
+
+  <!-- VIEW: FUSIÓN -->
+  <section class="view" id="view-fusion">
+    <div class="sec-header">
+      <div class="sec-title">⚡ <span data-i18n="fusion_title">FUSIONAR TOROS</span></div>
+      <div class="sec-subtitle" data-i18n="fusion_subtitle">Combina toros para crear mayor rareza</div>
+    </div>
+    <div id="fusion-list"></div>
+    <div class="help-box">
+      <b>📖 <span data-i18n="how_fuse">CÓMO FUSIONAR</span></b>
+      <span data-i18n="how_fuse_desc">1. Acumula los toros necesarios de la misma rareza<br>
+      2. Toca el botón "Fusionar" en el nivel deseado<br>
+      3. Paga la tarifa en $BTP<br>
+      4. ¡Tus toros se consumirán y obtendrás uno de mayor rareza!</span><br><br>
+      <b style="color:var(--red-bright)">⚠ <span data-i18n="attention">ATENCIÓN</span></b>
+      <span data-i18n="fuse_warn">Los toros consumidos se pierden permanentemente.</span>
+    </div>
+  </section>
+
+  <!-- VIEW: SWAP -->
+  <section class="view" id="view-swap">
+    <div class="sec-header">
+      <div class="sec-title">💱 <span data-i18n="swap_title">SWAP</span></div>
+      <div class="sec-subtitle" data-i18n="swap_subtitle">Intercambia BTP y WLD al instante</div>
+    </div>
+
+    <div class="swap-card" style="text-align:center">
+      <div style="font-size:64px;margin-bottom:8px;filter:drop-shadow(0 0 20px var(--gold-bright))">🔥💱</div>
+      <div style="font-family:'Anton',sans-serif;font-size:24px;color:var(--gold-bright);letter-spacing:2px;margin-bottom:6px" data-i18n="swap_btp_wld">SWAP BTP / WLD</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold-pale);line-height:1.6;margin-bottom:18px" data-i18n="swap_native_desc">
+        Intercambia tus tokens de forma segura<br>con el swap nativo de World App ⚡
+      </div>
+
+      <!-- Pares rápidos -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px">
+        <button class="swap-pair-btn" data-from="WLD" data-to="BTP" style="background:linear-gradient(135deg,var(--red),#c2410c);border:2px solid var(--gold-bright);border-radius:18px;padding:16px 10px;cursor:pointer;color:var(--white);font-family:'Anton',sans-serif;letter-spacing:1px;box-shadow:3px 3px 0 var(--black)">
+          <div style="font-size:24px">💵→🐂</div>
+          <div style="font-size:14px;margin-top:4px">WLD → BTP</div>
+          <div style="font-size:9px;color:var(--gold-pale);font-family:'JetBrains Mono',monospace;margin-top:2px" data-i18n="buy_btp">Comprar BTP</div>
+        </button>
+        <button class="swap-pair-btn" data-from="BTP" data-to="WLD" style="background:linear-gradient(135deg,#c2410c,var(--red-dark));border:2px solid var(--gold-bright);border-radius:18px;padding:16px 10px;cursor:pointer;color:var(--white);font-family:'Anton',sans-serif;letter-spacing:1px;box-shadow:3px 3px 0 var(--black)">
+          <div style="font-size:24px">🐂→💵</div>
+          <div style="font-size:14px;margin-top:4px">BTP → WLD</div>
+          <div style="font-size:9px;color:var(--gold-pale);font-family:'JetBrains Mono',monospace;margin-top:2px" data-i18n="sell_btp">Vender BTP</div>
+        </button>
+      </div>
+
+      <button class="swap-action-btn" id="open-swap-btn" data-i18n="open_swap">⚡ ABRIR SWAP</button>
+    </div>
+
+    <div class="help-box">
+      <b>💡 <span data-i18n="about_swap">SOBRE EL SWAP</span></b>
+      <span data-i18n="swap_desc">El swap se realiza dentro de World App de forma nativa y segura.<br>
+      Tus tokens nunca salen de tu wallet hasta que confirmes.<br>
+      Liquidez real en World Chain (Uniswap V2).<br><br>
+      <b style="color:var(--gold-bright)">Par disponible:</b> BTP ⇄ WLD</span>
+    </div>
+
+    <div style="background:var(--black-2);border:2px solid var(--red-dark);border-radius:20px;padding:14px;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold-pale);line-height:1.6;word-break:break-all">
+      <b style="color:var(--gold-bright);font-family:'Anton',sans-serif;font-size:12px;letter-spacing:1px;display:block;margin-bottom:6px">📋 CONTRATO BTP</b>
+      0x1b2e56Ff81a4eBdAB731e029ab71E950db76B376
+      <button id="copy-btp-contract" style="display:block;margin-top:8px;background:var(--gold-bright);color:var(--black);border:none;border-radius:10px;padding:6px 14px;font-family:'Anton',sans-serif;font-size:11px;letter-spacing:1px;cursor:pointer" data-i18n="copy_contract">📋 COPIAR CONTRATO</button>
+    </div>
+  </section>
+
+  <!-- VIEW: INVITAR -->
+  <section class="view" id="view-amigos">
+    <div class="sec-header">
+      <div class="sec-title">👥 <span data-i18n="invite_title">INVITA AMIGOS</span></div>
+      <div class="sec-subtitle" data-i18n="invite_subtitle">Gana BTP por cada amigo que se registre</div>
+    </div>
+
+    <div class="invite-hero">
+      <div class="invite-title" data-i18n="invite_hero_title">💸 GANA 50 BTP POR AMIGO</div>
+      <div class="invite-subtitle" data-i18n="invite_hero_sub">— Tu amigo también gana 25 BTP de bienvenida —</div>
+
+      <div class="invite-rewards">
+        <div class="reward-card">
+          <div class="r-num">50</div>
+          <div class="r-label" data-i18n="you_earn">TÚ GANAS BTP</div>
+        </div>
+        <div class="reward-card">
+          <div class="r-num">25</div>
+          <div class="r-label" data-i18n="friend_earns">AMIGO GANA BTP</div>
+        </div>
+      </div>
+
+      <div class="invite-code-box" id="invite-code-box" title="Tap para copiar">
+        <div class="invite-code-label" data-i18n="your_code">🎟️ TU CÓDIGO DE INVITACIÓN</div>
+        <div class="invite-code" id="invite-code">CARGANDO...</div>
+        <div class="invite-tap" data-i18n="tap_to_copy">👆 TOCA PARA COPIAR</div>
+      </div>
+
+      <div class="share-buttons">
+        <button class="share-btn" id="share-whatsapp">📱 WhatsApp</button>
+        <button class="share-btn" id="share-telegram">✈️ Telegram</button>
+        <button class="share-btn" id="share-twitter">🐦 X / Twitter</button>
+        <button class="share-btn" id="share-copy">📋 <span data-i18n="copy_link">Copiar link</span></button>
+      </div>
+    </div>
+
+    <div class="redeem-box">
+      <div class="redeem-title" data-i18n="have_code">🎁 ¿TIENES UN CÓDIGO?</div>
+      <div class="redeem-row">
+        <input type="text" class="redeem-input" id="redeem-input" data-i18n-placeholder="enter_code" placeholder="Ingresa código..." maxlength="12">
+        <button class="redeem-btn" id="redeem-btn" data-i18n="redeem">CANJEAR</button>
+      </div>
+      <div style="text-align:center;font-family:JetBrains Mono,monospace;font-size:10px;color:var(--gold-pale);margin-top:8px" data-i18n="redeem_note">
+        Solo puedes canjear UN código (al registrarte). Recibirás 25 BTP.
+      </div>
+    </div>
+
+    <div class="invite-stats">
+      <div class="stat-card">
+        <div class="stat-num" id="stat-friends">0</div>
+        <div class="stat-label" data-i18n="friends_invited">AMIGOS INVITADOS</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-friends-earned">0</div>
+        <div class="stat-label" data-i18n="btp_from_friends">BTP GANADOS</div>
+      </div>
+    </div>
+
+    <div class="friends-list">
+      <div class="redeem-title" data-i18n="my_friends">👥 MIS AMIGOS</div>
+      <div id="friends-list-content">
+        <div style="text-align:center;padding:18px;color:var(--dim);font-family:JetBrains Mono;font-size:11px" data-i18n="no_friends_yet">
+          Aún no has invitado a nadie. ¡Comparte tu código!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW: LOTERÍA (mantenimiento) -->
+  <section class="view" id="view-loteria">
+    <div style="text-align:center;padding:50px 20px;background:linear-gradient(135deg,var(--red),var(--black-2),var(--black));border:3px solid var(--gold-bright);border-radius:24px;box-shadow:0 0 0 3px var(--black),0 0 0 6px var(--red-dark),0 20px 60px rgba(251,191,36,0.3)">
+      <div style="font-size:72px;margin-bottom:12px;animation:bullPulse 3s infinite">🎰</div>
+      <div style="background:var(--gold-bright);color:var(--black);font-family:Anton,sans-serif;font-size:12px;letter-spacing:3px;padding:5px 14px;display:inline-block;margin-bottom:14px;box-shadow:3px 3px 0 var(--black);animation:blink 1.4s infinite;border-radius:14px" data-i18n="maintenance_badge">🚧 EN MANTENIMIENTO 🚧</div>
+      <div style="font-family:Anton,sans-serif;font-size:clamp(28px,7vw,42px);color:var(--gold-bright);letter-spacing:3px;line-height:1;margin-bottom:8px;text-shadow:3px 3px 0 var(--black),6px 6px 0 var(--red-dark)" data-i18n="coming_soon">PRÓXIMAMENTE</div>
+      <div style="font-family:'DM Serif Display',serif;font-style:italic;font-size:16px;color:var(--gold-pale);margin-bottom:18px" data-i18n="weekly_lottery">— Lotería Semanal $BTP —</div>
+      <div style="background:var(--black);border:2px dashed var(--gold-bright);border-radius:20px;padding:14px;margin:14px 0">
+        <div style="font-family:JetBrains Mono,monospace;font-size:11px;color:var(--gold-pale);letter-spacing:2px" data-i18n="guaranteed_prize">💎 PREMIO GARANTIZADO 💎</div>
+        <div style="font-family:Anton,sans-serif;font-size:clamp(36px,9vw,52px);color:var(--gold-bright);line-height:1;margin:6px 0;text-shadow:0 0 16px var(--gold-bright),3px 3px 0 var(--red-dark)">1.000.000</div>
+        <div style="font-family:JetBrains Mono,monospace;font-size:11px;color:var(--white)" data-i18n="btp_per_week">$BTP por semana</div>
+      </div>
+      <div style="background:rgba(0,0,0,0.5);padding:12px;border-left:3px solid var(--gold-bright);font-family:JetBrains Mono,monospace;font-size:12px;color:var(--gold-pale);line-height:1.7;text-align:left;border-radius:14px" data-i18n="lottery_features">
+        🎟️ <b style="color:var(--gold-bright)">Boletos a 500 BTP</b><br>
+        🏆 <b style="color:var(--gold-bright)">Top 3 ganadores</b> (50/30/20)<br>
+        ⏰ <b style="color:var(--gold-bright)">Sorteo cada domingo</b><br>
+        📈 <b style="color:var(--gold-bright)">El bote crece</b> con cada boleto
+      </div>
+      <div style="background:var(--red);color:var(--white);font-family:Anton,sans-serif;font-size:18px;letter-spacing:3px;padding:12px;margin-top:14px;border:2px solid var(--gold-bright);border-radius:18px">
+        <span data-i18n="available">DISPONIBLE</span> <span style="color:var(--gold-bright);animation:blink 1s infinite" data-i18n="very_soon">MUY PRONTO</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+  <button class="nav-btn active" data-view="inicio"><span class="nav-icon">🏠</span><span class="nav-label" data-i18n="nav_home">Inicio</span></button>
+  <button class="nav-btn" data-view="tienda"><span class="nav-icon">🛒</span><span class="nav-label" data-i18n="nav_shop">Tienda</span></button>
+  <button class="nav-btn" data-view="establo"><span class="nav-icon">🐂</span><span class="nav-label" data-i18n="nav_stable">Establo</span></button>
+  <button class="nav-btn" data-view="fusion"><span class="nav-icon">⚡</span><span class="nav-label" data-i18n="nav_fuse">Fusionar</span></button>
+  <button class="nav-btn" data-view="swap"><span class="nav-icon">💱</span><span class="nav-label" data-i18n="nav_swap">Swap</span></button>
+  <button class="nav-btn" data-view="amigos"><span class="nav-icon">👥</span><span class="nav-label" data-i18n="nav_invite">Invitar</span></button>
+  <button class="nav-btn" data-view="loteria"><span class="nav-icon">🎰</span><span class="nav-label" data-i18n="nav_lottery">Lotería</span></button>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- PACK OPENING MODAL -->
+<div class="pack-modal" id="pack-modal">
+  <div class="pack-modal-content">
+    <div class="pack-stage" id="pack-stage">Preparando sobre...</div>
+    <div class="pack-visual" id="pack-visual">📦</div>
+    <div class="reveal-name" id="reveal-name" style="display:none"></div>
+    <div class="reveal-rarity" id="reveal-rarity" style="display:none"></div>
+    <div class="reveal-stats" id="reveal-stats" style="display:none"></div>
+    <button class="pack-close" id="pack-close" style="display:none">¡GENIAL!</button>
+  </div>
+</div>
+
+<script>
+  // ============= CAPA DE ALMACENAMIENTO UNIVERSAL =============
+  // Usa window.storage si existe (dentro de Claude), si no usa localStorage (producción)
+  const Store = {
+    hasClaudeStorage: typeof window !== 'undefined' && window.storage && typeof window.storage.get === 'function',
+
+    async get(key, shared = false) {
+      if (this.hasClaudeStorage) {
+        try { return await window.storage.get(key, shared); } catch(e) { return null; }
+      }
+      try {
+        const v = localStorage.getItem(key);
+        return v !== null ? { key, value: v, shared } : null;
+      } catch(e) { return null; }
+    },
+
+    async set(key, value, shared = false) {
+      if (this.hasClaudeStorage) {
+        try { return await window.storage.set(key, value, shared); } catch(e) { return null; }
+      }
+      try {
+        localStorage.setItem(key, value);
+        return { key, value, shared };
+      } catch(e) { return null; }
+    },
+
+    async list(prefix = '', shared = false) {
+      if (this.hasClaudeStorage) {
+        try { return await window.storage.list(prefix, shared); } catch(e) { return { keys: [] }; }
+      }
+      try {
+        const keys = [];
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith(prefix)) keys.push(k);
+        }
+        return { keys, prefix, shared };
+      } catch(e) { return { keys: [] }; }
+    },
+
+    async delete(key, shared = false) {
+      if (this.hasClaudeStorage) {
+        try { return await window.storage.delete(key, shared); } catch(e) { return null; }
+      }
+      try { localStorage.removeItem(key); return { key, deleted: true, shared }; } catch(e) { return null; }
+    }
+  };
+
+  // ============= I18N =============
+  const I18N = {
+    es: {
+      // Header & navegación
+      balance: 'SALDO:', nav_home: 'Inicio', nav_shop: 'Tienda', nav_stable: 'Establo', nav_fuse: 'Fusionar', nav_lottery: 'Lotería',
+      // Stats
+      my_stats: 'Mis<br>Estadísticas', ranking: 'Clasificación',
+      my_stats_title: 'MIS ESTADÍSTICAS', stats_subtitle: 'Resumen del rendimiento de tu rancho',
+      total_bulls: 'TOTAL DE TOROS', producing: 'PRODUCIENDO', hungry: 'HAMBRIENTOS', day: 'DÍA',
+      collection: 'COLECCIÓN POR RAREZA',
+      // Ranking
+      global_rank: 'RANKING GLOBAL', rank_subtitle: 'Los mejores ganaderos del protocolo',
+      your_name: 'Tu nombre...', publish: 'PUBLICAR',
+      // PvP
+      pvp_arena: 'PVP ARENA', pvp_subtitle: 'Compite contra otros ganaderos',
+      coming_soon: 'PRÓXIMAMENTE', pvp_desc: 'Pelea con tus toros contra otros<br>jugadores y gana $BTP',
+      // Shop
+      shop_title: 'TIENDA DE SOBRES', shop_subtitle: 'Compra sobres y descubre tu toro',
+      how_packs: '¿CÓMO FUNCIONAN LOS SOBRES?',
+      how_packs_desc: 'Cada sobre contiene <b>1 toro aleatorio</b> según las probabilidades indicadas.<br>Cuanto más raro el sobre, mejores posibilidades de obtener toros poderosos.',
+      distribution: 'DISTRIBUCIÓN DE LA COMPRA',
+      dist_desc: '70% al Pool del contrato · 30% al Dev<br>El Pool sustenta las recompensas diarias y crece con cada compra.',
+      // Stable
+      my_stable: 'MI ESTABLE', live_harvest: 'COSECHA EN VIVO',
+      hrs: 'Hrs', sec: 'Seg', claim_btn: 'RECLAMAR 🤑', no_btp_yet: 'SIN BTP AÚN',
+      common_short: 'Común', buy_food: '🍽️ COMPRAR ALIMENTO',
+      food_desc: 'Común: alimentar cada 12h · Premium: cada 24h',
+      // Fusion
+      fusion_title: 'FUSIONAR TOROS', fusion_subtitle: 'Combina toros para crear mayor rareza',
+      how_fuse: 'CÓMO FUSIONAR',
+      how_fuse_desc: '1. Acumula los toros necesarios de la misma rareza<br>2. Toca el botón "Fusionar" en el nivel deseado<br>3. Paga la tarifa en $BTP<br>4. ¡Tus toros se consumirán y obtendrás uno de mayor rareza!',
+      attention: 'ATENCIÓN', fuse_warn: 'Los toros consumidos se pierden permanentemente.',
+      // Toasts
+      no_funds: 'SIN FONDOS', limit_reached: 'LÍMITE ALCANZADO',
+      // Toros en estado
+      hungry_short: 'HAMBRE',
+      // Lotería
+      maintenance_badge: '🚧 EN MANTENIMIENTO 🚧',
+      weekly_lottery: '— Lotería Semanal $BTP —',
+      guaranteed_prize: '💎 PREMIO GARANTIZADO 💎',
+      btp_per_week: '$BTP por semana',
+      available: 'DISPONIBLE',
+      very_soon: 'MUY PRONTO',
+      lottery_features: '🎟️ <b style="color:var(--gold-bright)">Boletos a 500 BTP</b><br>🏆 <b style="color:var(--gold-bright)">Top 3 ganadores</b> (50/30/20)<br>⏰ <b style="color:var(--gold-bright)">Sorteo cada domingo</b><br>📈 <b style="color:var(--gold-bright)">El bote crece</b> con cada boleto',
+      // Dinámicos
+      fee: 'Tarifa',
+      available_word: 'Disponible',
+      possible_fusions: 'Fusiones posibles',
+      fuse_btn: 'FUSIONAR',
+      open_pack: 'ABRIR SOBRE',
+      no_funds_btn: 'SIN FONDOS',
+      claim_word: 'RECLAMAR',
+      day_short: '/día',
+      bulls: 'toros',
+      producing_word: 'produciendo',
+      // SWAP
+      nav_swap: 'Swap',
+      game_balance: 'BTP DEL JUEGO:',
+      wallet_balance: 'BTP EN WALLET',
+      swap_title: 'SWAP',
+      swap_subtitle: 'Intercambia tokens con liquidez real',
+      wallet_not_connected: '⚠ Wallet no conectada',
+      connect_wallet: 'CONECTAR WALLET',
+      wallet_connected: '✓ Wallet conectada',
+      you_pay: 'PAGAS',
+      you_receive: 'RECIBES',
+      balance_short: 'Saldo',
+      rate: 'Tasa',
+      slippage: 'Slippage',
+      network: 'Red',
+      provider: 'Liquidez',
+      swap_now: 'SWAP AHORA',
+      about_swap: 'SOBRE EL SWAP',
+      swap_desc: 'El swap se realiza dentro de World App de forma nativa y segura.<br>Tus tokens nunca salen de tu wallet hasta que confirmes.<br>Liquidez real en World Chain (Uniswap V2).<br><br><b style="color:var(--gold-bright)">Par disponible:</b> BTP ⇄ WLD',
+      swap_btp_wld: 'SWAP BTP / WLD',
+      swap_native_desc: 'Intercambia tus tokens de forma segura<br>con el swap nativo de World App ⚡',
+      buy_btp: 'Comprar BTP',
+      sell_btp: 'Vender BTP',
+      open_swap: '⚡ ABRIR SWAP',
+      copy_contract: '📋 COPIAR CONTRATO',
+      // INVITAR
+      nav_invite: 'Invitar',
+      invite_title: 'INVITA AMIGOS',
+      invite_subtitle: 'Gana BTP por cada amigo que se registre',
+      invite_hero_title: '💸 GANA 50 BTP POR AMIGO',
+      invite_hero_sub: '— Tu amigo también gana 25 BTP de bienvenida —',
+      you_earn: 'TÚ GANAS BTP',
+      friend_earns: 'AMIGO GANA BTP',
+      your_code: '🎟️ TU CÓDIGO DE INVITACIÓN',
+      tap_to_copy: '👆 TOCA PARA COPIAR',
+      copy_link: 'Copiar link',
+      have_code: '🎁 ¿TIENES UN CÓDIGO?',
+      enter_code: 'Ingresa código...',
+      redeem: 'CANJEAR',
+      redeem_note: 'Solo puedes canjear UN código (al registrarte). Recibirás 25 BTP.',
+      friends_invited: 'AMIGOS INVITADOS',
+      btp_from_friends: 'BTP GANADOS',
+      my_friends: '👥 MIS AMIGOS',
+      no_friends_yet: 'Aún no has invitado a nadie. ¡Comparte tu código!',
+      invite_msg: '¡Hola! Únete a Bull Token Protocol y empieza a ganar $BTP criando toros. Usa mi código:',
+    },
+    en: {
+      balance: 'BALANCE:', nav_home: 'Home', nav_shop: 'Shop', nav_stable: 'Stable', nav_fuse: 'Fuse', nav_lottery: 'Lottery',
+      my_stats: 'My<br>Stats', ranking: 'Ranking',
+      my_stats_title: 'MY STATS', stats_subtitle: 'Summary of your ranch performance',
+      total_bulls: 'TOTAL BULLS', producing: 'PRODUCING', hungry: 'HUNGRY', day: 'DAY',
+      collection: 'COLLECTION BY RARITY',
+      global_rank: 'GLOBAL RANKING', rank_subtitle: 'Top ranchers of the protocol',
+      your_name: 'Your name...', publish: 'PUBLISH',
+      pvp_arena: 'PVP ARENA', pvp_subtitle: 'Compete against other ranchers',
+      coming_soon: 'COMING SOON', pvp_desc: 'Battle with your bulls against other<br>players and earn $BTP',
+      shop_title: 'PACK SHOP', shop_subtitle: 'Buy packs and discover your bull',
+      how_packs: 'HOW DO PACKS WORK?',
+      how_packs_desc: 'Each pack contains <b>1 random bull</b> based on the listed probabilities.<br>The rarer the pack, the better the chances of powerful bulls.',
+      distribution: 'PURCHASE DISTRIBUTION',
+      dist_desc: '70% to contract Pool · 30% to Dev<br>The Pool sustains daily rewards and grows with every purchase.',
+      my_stable: 'MY STABLE', live_harvest: 'LIVE HARVEST',
+      hrs: 'Hrs', sec: 'Sec', claim_btn: 'CLAIM 🤑', no_btp_yet: 'NO BTP YET',
+      common_short: 'Common', buy_food: '🍽️ BUY FOOD',
+      food_desc: 'Common: feed every 12h · Premium: every 24h',
+      fusion_title: 'FUSE BULLS', fusion_subtitle: 'Combine bulls to create higher rarity',
+      how_fuse: 'HOW TO FUSE',
+      how_fuse_desc: '1. Collect the required bulls of the same rarity<br>2. Tap "Fuse" at the desired level<br>3. Pay the $BTP fee<br>4. Your bulls will be consumed and you\'ll get a higher rarity one!',
+      attention: 'WARNING', fuse_warn: 'Consumed bulls are permanently lost.',
+      no_funds: 'INSUFFICIENT FUNDS', limit_reached: 'LIMIT REACHED',
+      hungry_short: 'HUNGRY',
+      // Lotería EN
+      maintenance_badge: '🚧 UNDER MAINTENANCE 🚧',
+      weekly_lottery: '— Weekly $BTP Lottery —',
+      guaranteed_prize: '💎 GUARANTEED PRIZE 💎',
+      btp_per_week: '$BTP per week',
+      available: 'AVAILABLE',
+      very_soon: 'VERY SOON',
+      lottery_features: '🎟️ <b style="color:var(--gold-bright)">Tickets at 500 BTP</b><br>🏆 <b style="color:var(--gold-bright)">Top 3 winners</b> (50/30/20)<br>⏰ <b style="color:var(--gold-bright)">Draw every Sunday</b><br>📈 <b style="color:var(--gold-bright)">Pot grows</b> with every ticket',
+      // Dinámicos EN
+      fee: 'Fee',
+      available_word: 'Available',
+      possible_fusions: 'Possible fusions',
+      fuse_btn: 'FUSE',
+      open_pack: 'OPEN PACK',
+      no_funds_btn: 'NO FUNDS',
+      claim_word: 'CLAIM',
+      day_short: '/day',
+      bulls: 'bulls',
+      producing_word: 'producing',
+      // SWAP EN
+      nav_swap: 'Swap',
+      game_balance: 'GAME BTP:',
+      wallet_balance: 'WALLET BTP',
+      swap_title: 'SWAP',
+      swap_subtitle: 'Trade tokens with real liquidity',
+      wallet_not_connected: '⚠ Wallet not connected',
+      connect_wallet: 'CONNECT WALLET',
+      wallet_connected: '✓ Wallet connected',
+      you_pay: 'YOU PAY',
+      you_receive: 'YOU RECEIVE',
+      balance_short: 'Balance',
+      rate: 'Rate',
+      slippage: 'Slippage',
+      network: 'Network',
+      provider: 'Liquidity',
+      swap_now: 'SWAP NOW',
+      about_swap: 'ABOUT SWAP',
+      swap_desc: 'The swap happens inside World App, natively and securely.<br>Your tokens never leave your wallet until you confirm.<br>Real liquidity on World Chain (Uniswap V2).<br><br><b style="color:var(--gold-bright)">Available pair:</b> BTP ⇄ WLD',
+      swap_btp_wld: 'SWAP BTP / WLD',
+      swap_native_desc: 'Swap your tokens safely<br>with World App native swap ⚡',
+      buy_btp: 'Buy BTP',
+      sell_btp: 'Sell BTP',
+      open_swap: '⚡ OPEN SWAP',
+      copy_contract: '📋 COPY CONTRACT',
+      // INVITAR EN
+      nav_invite: 'Invite',
+      invite_title: 'INVITE FRIENDS',
+      invite_subtitle: 'Earn BTP for every friend that signs up',
+      invite_hero_title: '💸 EARN 50 BTP PER FRIEND',
+      invite_hero_sub: '— Your friend also gets 25 BTP welcome bonus —',
+      you_earn: 'YOU EARN BTP',
+      friend_earns: 'FRIEND EARNS BTP',
+      your_code: '🎟️ YOUR INVITE CODE',
+      tap_to_copy: '👆 TAP TO COPY',
+      copy_link: 'Copy link',
+      have_code: '🎁 HAVE A CODE?',
+      enter_code: 'Enter code...',
+      redeem: 'REDEEM',
+      redeem_note: 'You can only redeem ONE code (at signup). You\'ll get 25 BTP.',
+      friends_invited: 'FRIENDS INVITED',
+      btp_from_friends: 'BTP EARNED',
+      my_friends: '👥 MY FRIENDS',
+      no_friends_yet: 'You haven\'t invited anyone yet. Share your code!',
+      invite_msg: 'Hey! Join Bull Token Protocol and start earning $BTP raising bulls. Use my code:',
+    }
+  };
+  let currentLang = 'es';
+  function t(key) { return (I18N[currentLang] && I18N[currentLang][key]) || I18N.es[key] || key; }
+  function applyI18n() {
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      el.innerHTML = t(el.dataset.i18n);
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      el.placeholder = t(el.dataset.i18nPlaceholder);
+    });
+    // Bandera del botón
+    document.getElementById('lang-btn').textContent = currentLang === 'es' ? '🇪🇸' : '🇬🇧';
+  }
+  async function toggleLang() {
+    currentLang = currentLang === 'es' ? 'en' : 'es';
+    try { await Store.set('btp:v4:lang', currentLang); } catch(e) {}
+    applyI18n();
+    renderAll();
+  }
+  async function loadLang() {
+    try {
+      const r = await Store.get('btp:v4:lang');
+      if (r && (r.value === 'es' || r.value === 'en')) currentLang = r.value;
+    } catch(e) {}
+  }
+
+  // ============= CONSTANTES =============
+  const TOKEN_PRICE = 0.000005954;
+  const POOL_INICIAL = 25_000_000;
+
+  // 🖼️ IMÁGENES desde GitHub (URL directa de raw.githubusercontent.com)
+  // Versión con cache-busting para forzar carga fresca
+  const IMG_VERSION = 'v' + Date.now();
+  const IMG_BASE = 'https://raw.githubusercontent.com/andres2282/BTP-imagenes/main/';
+  const IMG_SUFFIX = '.png';
+  function img(name) { return IMG_BASE + name + IMG_SUFFIX; }
+
+  // 10 TOROS (siguiendo tu imagen)
+  const TOROS = [
+    { id: 0, name: 'Toro Común',     emoji: '🐂', image: img('toro_1_comun'),      rarity: 'Común',       color: 'r-comun',      income: 5,     desc: 'Fuerte y resistente, el más básico del establo.' },
+    { id: 1, name: 'Toro Rural',     emoji: '🐃', image: img('toro_2_rural'),      rarity: 'Rural',       color: 'r-rural',      income: 35,    desc: 'Criado en campos abiertos, con más velocidad y energía.' },
+    { id: 2, name: 'Toro Bravo',     emoji: '🐂', image: IMG_BASE + 'toro_3_bravo..png', rarity: 'Bravo',       color: 'r-bravo',      income: 110,   desc: 'Temperamento agresivo y gran poder de ataque.' },
+    { id: 3, name: 'Toro de Hierro', emoji: '🐃', image: img('toro_4_hierro'),     rarity: 'Hierro',      color: 'r-hierro',     income: 320,   desc: 'Piel dura como metal, difícil de derrotar.' },
+    { id: 4, name: 'Toro Salvaje',   emoji: '🐂', image: img('toro_5_salvaje'),    rarity: 'Salvaje',     color: 'r-salvaje',    income: 850,   desc: 'Vive libre y posee fuerza impredecible.' },
+    { id: 5, name: 'Toro Alfa',      emoji: '🐃', image: img('toro_6_alfa'),       rarity: 'Alfa',        color: 'r-alfa',       income: 2200,  desc: 'Lidera la manada y domina a los demás toros.' },
+    { id: 6, name: 'Toro Legendario',emoji: '🐂', image: img('toro_7_legendario'), rarity: 'Legendario',  color: 'r-legendario', income: 5500,  desc: 'Muy raro, conocido por su increíble resistencia.' },
+    { id: 7, name: 'Toro Celestial', emoji: '🐃', image: img('toro_8_celestial'),  rarity: 'Celestial',   color: 'r-celestial',  income: 13000, desc: 'Envuelto en energía divina y velocidad sobrenatural.' },
+    { id: 8, name: 'Toro Titán',     emoji: '🐂', image: img('toro_9_titan'),      rarity: 'Titán',       color: 'r-titan',      income: 30000, desc: 'Gigante colosal con poder devastador.' },
+    { id: 9, name: 'Toro Supremo',   emoji: '🐃', image: img('toro_10_supremo'),   rarity: 'Supremo',     color: 'r-supremo',    income: 70000, desc: 'El más poderoso, dueño absoluto de la arena.' },
+  ];
+
+  // SOBRES con probabilidades
+  const PACKS = [
+    {
+      id: 'comun',  name: 'COMÚN',  brand: 'BULL', emoji: '🐂', image: img('sobre_comun'),
+      priceOld: 2000,   price: 1800,
+      borderColor: '#9aa0a6', glow: '#d4d4d4',
+      bg1: '#1a1a1a', bg2: '#000',
+      probs: [
+        { id: 0, pct: 80 },
+        { id: 1, pct: 20 },
+      ]
+    },
+    {
+      id: 'rural', name: 'RURAL', brand: 'BULL', emoji: '🐃', image: img('sobre_rural'),
+      priceOld: 5000,   price: 4500,
+      borderColor: '#4ade80', glow: '#22c55e',
+      bg1: '#0a2e0a', bg2: '#000',
+      probs: [
+        { id: 1, pct: 70 },
+        { id: 2, pct: 25 },
+        { id: 0, pct: 5 },
+      ]
+    },
+    {
+      id: 'bravo', name: 'BRAVO', brand: 'BULL', emoji: '🐂', image: img('sobre_bravo'),
+      priceOld: 12000,  price: 10000,
+      borderColor: '#fb923c', glow: '#f97316',
+      bg1: '#2e1500', bg2: '#000',
+      probs: [
+        { id: 2, pct: 60 },
+        { id: 3, pct: 30 },
+        { id: 4, pct: 10 },
+      ]
+    },
+    {
+      id: 'epico', name: 'ÉPICO', brand: 'BULL', emoji: '🐃', image: img('sobre_epico'),
+      priceOld: 30000,  price: 27000,
+      borderColor: '#38bdf8', glow: '#0ea5e9',
+      bg1: '#001a2e', bg2: '#000',
+      probs: [
+        { id: 3, pct: 50 },
+        { id: 4, pct: 35 },
+        { id: 5, pct: 15 },
+      ]
+    },
+    {
+      id: 'alfa',  name: 'ALFA',  brand: 'BULL', emoji: '🐂', image: img('sobre_alfa'),
+      priceOld: 75000,  price: 65000,
+      borderColor: '#facc15', glow: '#eab308',
+      bg1: '#2e2400', bg2: '#000',
+      probs: [
+        { id: 5, pct: 55 },
+        { id: 6, pct: 30 },
+        { id: 7, pct: 15 },
+      ]
+    },
+    {
+      id: 'legend', name: 'LEGENDARIO', brand: 'BULL', emoji: '🐃', image: img('sobre_legendario'),
+      priceOld: 200000, price: 180000,
+      borderColor: '#c084fc', glow: '#a855f7',
+      bg1: '#1a0033', bg2: '#000',
+      probs: [
+        { id: 6, pct: 50 },
+        { id: 7, pct: 35 },
+        { id: 8, pct: 15 },
+      ]
+    },
+    {
+      id: 'divino', name: 'DIVINO', brand: 'BULL', emoji: '🐂', image: img('sobre_divino'),
+      priceOld: 500000, price: 450000,
+      borderColor: '#06b6d4', glow: '#0891b2',
+      bg1: '#001a1a', bg2: '#000',
+      probs: [
+        { id: 7, pct: 50 },
+        { id: 8, pct: 35 },
+        { id: 9, pct: 15 },
+      ]
+    },
+    {
+      id: 'supremo', name: 'SUPREMO', brand: 'BULL', emoji: '🐃', image: img('sobre_supremo'),
+      priceOld: 1200000, price: 1100000,
+      borderColor: '#ef4444', glow: '#dc2626',
+      bg1: '#2e0000', bg2: '#000',
+      probs: [
+        { id: 8, pct: 70 },
+        { id: 9, pct: 30 },
+      ]
+    },
+    {
+      id: 'god', name: 'GOD PACK', brand: '👑 BULL', emoji: '🐂', image: img('sobre_god'),
+      priceOld: 3000000, price: 2700000,
+      borderColor: '#fbbf24', glow: '#f59e0b',
+      bg1: '#3d2a00', bg2: '#1a1a00',
+      probs: [
+        { id: 9, pct: 60 },
+        { id: 8, pct: 30 },
+        { id: 7, pct: 10 },
+      ]
+    },
+  ];
+
+  // FUSIONES
+  const FUSIONES = [
+    { from: 0, to: 1, qty: 5,  cost: 1000   },
+    { from: 1, to: 2, qty: 4,  cost: 4000   },
+    { from: 2, to: 3, qty: 4,  cost: 12000  },
+    { from: 3, to: 4, qty: 3,  cost: 35000  },
+    { from: 4, to: 5, qty: 3,  cost: 90000  },
+    { from: 5, to: 6, qty: 3,  cost: 220000 },
+    { from: 6, to: 7, qty: 3,  cost: 550000 },
+    { from: 7, to: 8, qty: 3,  cost: 1300000},
+    { from: 8, to: 9, qty: 3,  cost: 3000000},
+  ];
+
+  // ALIMENTOS
+  const FOOD = {
+    common:  { name: 'Alimento Común',   icon: '🌾', cost: 80,  feedHours: 12 },
+    premium: { name: 'Alimento Premium', icon: '⭐', cost: 180, feedHours: 24 },
+  };
+
+  // ============= ESTADO =============
+  let state = {
+    balance: 1000,
+    owned: [{ id: 0, fedUntil: Date.now() + 24*3600*1000 }],
+    inventory: { common: 3, premium: 0 },
+    lastClaim: Date.now(),
+    totalEarned: 0,
+    totalSpent: 0,
+    playerName: 'ganadero1',
+    pool: POOL_INICIAL,
+    devWallet: 0,
+    claimedTotal: 0,
+    volume: 0,
+    // Invitaciones
+    inviteCode: '',
+    redeemedCode: false,
+    friends: [],
+    friendsEarned: 0,
+    walletConnected: false,
+    walletAddress: '',
+    verified: false,
+  };
+
+  // ============= CÓDIGO DE INVITACIÓN =============
+  function generateInviteCode() {
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let code = 'BTP';
+    for (let i = 0; i < 5; i++) code += chars[Math.floor(Math.random() * chars.length)];
+    return code;
+  }
+
+  // ============= LÍMITES =============
+  function maxCopies(toroId) { return toroId === 0 ? 10 : (toroId === 1 ? 10 : 5); }
+  function countOwned(toroId) { return state.owned.filter(o => o.id === toroId).length; }
+
+  // ============= STORAGE =============
+  async function saveState() {
+    try { await Store.set('btp:v4:state', JSON.stringify(state)); } catch(e) {}
+  }
+  async function loadState() {
+    try {
+      const r = await Store.get('btp:v4:state');
+      if (r) state = { ...state, ...JSON.parse(r.value) };
+    } catch(e) {}
+  }
+  async function saveGlobals() {
+    try {
+      await Store.set('btp:v4:globals', JSON.stringify({
+        pool: state.pool, devWallet: state.devWallet, claimedTotal: state.claimedTotal, volume: state.volume
+      }), true);
+    } catch(e) {}
+  }
+  async function loadGlobals() {
+    try {
+      const r = await Store.get('btp:v4:globals', true);
+      if (r) {
+        const g = JSON.parse(r.value);
+        state.pool = g.pool ?? POOL_INICIAL;
+        state.devWallet = g.devWallet ?? 0;
+        state.claimedTotal = g.claimedTotal ?? 0;
+        state.volume = g.volume ?? 0;
+      }
+    } catch(e) {}
+  }
+
+  // ============= LÓGICA =============
+  function isToroFed(toro) { return toro.fedUntil > Date.now(); }
+  function fedToros() { return state.owned.filter(isToroFed); }
+  function hungryToros() { return state.owned.filter(t => !isToroFed(t)); }
+  function dailyRate() { return fedToros().reduce((s, t) => s + TOROS[t.id].income, 0); }
+  function dailyRatePotential() { return state.owned.reduce((s, t) => s + TOROS[t.id].income, 0); }
+  function pendingBTPLive() {
+    const elapsed = (Date.now() - state.lastClaim) / 1000;
+    const dayFrac = Math.min(elapsed / 86400, 1);
+    return dailyRate() * dayFrac;
+  }
+  function ratePerSecond() { return dailyRate() / 86400; }
+
+  // ============= UI =============
+  function fmt(n) { return Math.floor(n).toLocaleString('es-ES'); }
+  function fmtUsd(btp) { return (btp * TOKEN_PRICE).toFixed(4); }
+  function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+  function renderSaldo() {
+    document.getElementById('balance').innerHTML = fmt(state.balance) + '<small>$BTP</small>';
+    document.getElementById('balance-usd').textContent = '≈ $' + fmtUsd(state.balance) + ' USD';
+    document.getElementById('wallet-name').textContent = state.playerName || 'ganadero1';
+    document.getElementById('inv-common').textContent = state.inventory.common;
+    document.getElementById('inv-premium').textContent = state.inventory.premium;
+  }
+
+  function renderStats() {
+    const total = state.owned.length;
+    const fed = fedToros().length;
+    const hungry = hungryToros().length;
+    document.getElementById('stat-total-toros').textContent = total;
+    document.getElementById('stat-producing').textContent = fed;
+    document.getElementById('stat-hungry').textContent = hungry;
+    document.getElementById('stat-rate').textContent = fmt(dailyRatePotential());
+
+    // Colección por rareza
+    const list = document.getElementById('coleccion-list');
+    list.innerHTML = '';
+    const counts = {};
+    for (const o of state.owned) counts[o.id] = (counts[o.id] || 0) + 1;
+    let hasAny = false;
+    for (const toro of TOROS) {
+      const c = counts[toro.id] || 0;
+      if (c === 0) continue;
+      hasAny = true;
+      const ownedToros = state.owned.filter(o => o.id === toro.id);
+      const fedCount = ownedToros.filter(isToroFed).length;
+      const totalRate = fedCount * toro.income;
+      const row = document.createElement('div');
+      row.className = 'col-row';
+      row.innerHTML = `
+        <div class="col-emoji"><img src="${toro.image}" alt="${toro.name}" onerror="this.outerHTML='${toro.emoji}'" /></div>
+        <div class="col-name" style="color:var(--${toro.color})">${toro.name}</div>
+        <div class="col-count">${c}×</div>
+        <div class="col-rate">${fmt(totalRate)}${t('day_short')}</div>
+      `;
+      list.appendChild(row);
+    }
+    if (!hasAny) {
+      list.innerHTML = `<div style="text-align:center;padding:20px;color:var(--dim);font-family:JetBrains Mono">${currentLang === 'es' ? 'Sin toros aún 🐂' : 'No bulls yet 🐂'}</div>`;
+    }
+  }
+
+  function renderCosecha() {
+    const live = pendingBTPLive();
+    const rate = ratePerSecond();
+    const elapsed = (Date.now() - state.lastClaim) / 1000;
+    const remaining = Math.max(86400 - elapsed, 0);
+    const h = Math.floor(remaining / 3600);
+    const m = Math.floor((remaining % 3600) / 60);
+    const s = Math.floor(remaining % 60);
+
+    const el = document.getElementById('cosecha-amount');
+    const decimals = rate < 0.01 ? 4 : (rate < 1 ? 3 : 2);
+    el.textContent = live.toLocaleString('es-ES', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+    document.getElementById('cosecha-usd').textContent = '$' + (live * TOKEN_PRICE).toFixed(6);
+    document.getElementById('cosecha-rate').textContent = rate.toFixed(4);
+    document.getElementById('cd-hrs').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-min').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-sec').textContent = String(s).padStart(2,'0');
+
+    const btn = document.getElementById('cosecha-btn');
+    const claimable = Math.floor(live);
+    btn.disabled = claimable < 1;
+    btn.textContent = claimable < 1 ? t('no_btp_yet') : `${t('claim_word')} ${fmt(claimable)} 🤑`;
+
+    document.getElementById('establo-subtitle').textContent =
+      `${state.owned.length} ${t('bulls')} · ${fedToros().length} ${t('producing_word')} · ${fmt(dailyRatePotential())} $BTP/${t('day').toLowerCase()}`;
+  }
+
+  function renderEstablo() {
+    const grid = document.getElementById('toros-grid');
+    grid.innerHTML = '';
+    if (!state.owned.length) {
+      grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:30px;color:var(--dim);font-family:JetBrains Mono">Sin toros en el establo</div>';
+      return;
+    }
+    for (let idx = 0; idx < state.owned.length; idx++) {
+      const myToro = state.owned[idx];
+      const toro = TOROS[myToro.id];
+      const remaining = Math.max(myToro.fedUntil - Date.now(), 0);
+      const pct = Math.min(remaining / (24 * 3600 * 1000) * 100, 100);
+      const fed = remaining > 0;
+      let energyClass = '';
+      if (pct < 25) energyClass = 'critical';
+      else if (pct < 50) energyClass = 'low';
+      const hrsLeft = Math.floor(remaining / 3600000);
+      const minsLeft = Math.floor((remaining % 3600000) / 60000);
+
+      const sameType = state.owned.filter(o => o.id === myToro.id);
+      const copyNum = sameType.indexOf(myToro) + 1;
+      const totalCopies = sameType.length;
+      const copyStamp = totalCopies > 1 ? `<div class="copy-stamp">#${copyNum}/${totalCopies}</div>` : '';
+
+      const card = document.createElement('div');
+      card.className = 'toro-card' + (fed ? '' : ' energy-low');
+      card.style.setProperty('--rarity-color', `var(--${toro.color})`);
+      card.innerHTML = `
+        ${copyStamp}
+        <div class="toro-emoji"><img src="${toro.image}" alt="${toro.name}" onerror="this.outerHTML='${toro.emoji}'" /></div>
+        <div class="toro-name">${toro.name}</div>
+        <div class="rarity-tag" style="background:var(--${toro.color})">${toro.rarity}</div>
+        <div class="toro-rate">${fmt(toro.income)} BTP${t('day_short')}</div>
+        <div class="energy-label"><span>⚡ ${pct.toFixed(0)}%</span><b>${fed ? `${hrsLeft}h ${minsLeft}m` : t('hungry_short')}</b></div>
+        <div class="energy-bar"><div class="energy-fill ${energyClass}" style="width:${pct}%"></div></div>
+        <div class="feed-btns">
+          <button class="feed-btn" data-feed="${idx}" data-food="common" ${state.inventory.common < 1 ? 'disabled' : ''}>🌾</button>
+          <button class="feed-btn" data-feed="${idx}" data-food="premium" ${state.inventory.premium < 1 ? 'disabled' : ''}>⭐</button>
+        </div>
+      `;
+      grid.appendChild(card);
+    }
+    grid.querySelectorAll('[data-feed]').forEach(b => {
+      b.addEventListener('click', () => feedToro(+b.dataset.feed, b.dataset.food));
+    });
+  }
+
+  function renderTienda() {
+    const grid = document.getElementById('pack-grid');
+    grid.innerHTML = '';
+    for (const pack of PACKS) {
+      const afford = state.balance >= pack.price;
+      const card = document.createElement('div');
+      card.className = 'pack-card';
+      card.style.setProperty('--pack-border', pack.borderColor);
+      card.style.setProperty('--pack-glow', pack.glow);
+      card.style.setProperty('--pack-bg-1', pack.bg1);
+      card.style.setProperty('--pack-bg-2', pack.bg2);
+      const probsHtml = pack.probs.map(p =>
+        `<div><span>${TOROS[p.id].name}</span><b>${p.pct}%</b></div>`
+      ).join('');
+      card.innerHTML = `
+        <div class="pack-random-badge">1<br>TORO<br>RANDOM</div>
+        <div class="pack-brand">$BTP ${pack.brand}</div>
+        <div class="pack-bull-img"><img src="${pack.image}" alt="${pack.name}" onerror="this.outerHTML='${pack.emoji}'" /></div>
+        <div class="pack-name">${pack.name}</div>
+        <div class="pack-probs">${probsHtml}</div>
+        <div class="pack-prices">
+          <span class="pack-price-old">${fmt(pack.priceOld)}</span>
+          <span class="pack-price-new">${fmt(pack.price)}<span class="pack-price-unit">BTP</span></span>
+        </div>
+        <button class="pack-buy" data-pack="${pack.id}" ${afford ? '' : 'disabled'}>
+          ${afford ? t('open_pack') : t('no_funds_btn')}
+        </button>
+      `;
+      grid.appendChild(card);
+    }
+    grid.querySelectorAll('[data-pack]').forEach(b => {
+      b.addEventListener('click', () => openPack(b.dataset.pack));
+    });
+  }
+
+  function renderFusion() {
+    const list = document.getElementById('fusion-list');
+    list.innerHTML = '';
+    for (const f of FUSIONES) {
+      const fromToro = TOROS[f.from];
+      const toToro = TOROS[f.to];
+      const have = countOwned(f.from);
+      const maxFusions = Math.floor(have / f.qty);
+      const canFuse = have >= f.qty && state.balance >= f.cost && countOwned(f.to) < maxCopies(f.to);
+      const row = document.createElement('div');
+      row.className = 'fusion-row';
+      row.innerHTML = `
+        <div class="fusion-flow">
+          <div class="fusion-item">
+            <span class="fusion-emoji"><img src="${fromToro.image}" alt="${fromToro.name}" onerror="this.outerHTML='${fromToro.emoji}'" /></span>
+            <span style="color:var(--${fromToro.color})">${f.qty}× ${fromToro.name}</span>
+          </div>
+          <div class="fusion-arrow">→</div>
+          <div class="fusion-item">
+            <span class="fusion-emoji"><img src="${toToro.image}" alt="${toToro.name}" onerror="this.outerHTML='${toToro.emoji}'" /></span>
+            <span style="color:var(--${toToro.color})">1× ${toToro.name}</span>
+          </div>
+        </div>
+        <div class="fusion-meta">
+          <div>
+            ${t('fee')}: <b>${fmt(f.cost)} BTP</b><br>
+            ${t('available_word')}: <span class="available ${have >= f.qty ? 'ok':''}">${have}/${f.qty}</span> · ${t('possible_fusions')}: <b>${maxFusions}</b>
+          </div>
+          <button class="fusion-btn" data-fuse="${f.from}" ${canFuse ? '' : 'disabled'}>${t('fuse_btn')}</button>
+        </div>
+      `;
+      list.appendChild(row);
+    }
+    list.querySelectorAll('[data-fuse]').forEach(b => {
+      b.addEventListener('click', () => fuseToro(+b.dataset.fuse));
+    });
+  }
+
+  async function renderLeaderboard() {
+    const lb = document.getElementById('leaderboard');
+    lb.innerHTML = '<div style="padding:20px;text-align:center;color:var(--dim);font-family:JetBrains Mono;font-size:12px">Cargando...</div>';
+    document.getElementById('player-name').value = state.playerName || '';
+    try {
+      const r = await Store.list('rank:', true);
+      const keys = r?.keys || [];
+      const entries = [];
+      for (const k of keys) {
+        try { const v = await Store.get(k, true); if (v) entries.push(JSON.parse(v.value)); } catch(e) {}
+      }
+      entries.sort((a,b) => b.score - a.score);
+      const top = entries.slice(0, 20);
+      lb.innerHTML = '';
+      if (!top.length) {
+        lb.innerHTML = '<div style="padding:30px;text-align:center;color:var(--dim);font-family:JetBrains Mono">Sé el primero en publicar 🐂</div>';
+        return;
+      }
+      top.forEach((e, i) => {
+        const you = e.name === state.playerName;
+        const row = document.createElement('div');
+        row.className = 'lb-row' + (you ? ' you' : '');
+        row.innerHTML = `<div class="lb-rank">#${i+1}</div><div class="lb-name">${escapeHtml(e.name)}${you ? ' 👈' : ''}</div><div class="lb-score">${fmt(e.score)} BTP</div>`;
+        lb.appendChild(row);
+      });
+    } catch(e) {
+      lb.innerHTML = '<div style="padding:20px;text-align:center;color:var(--dim)">Error cargando</div>';
+    }
+  }
+
+  function renderAll() {
+    renderSaldo();
+    renderStats();
+    renderCosecha();
+    renderEstablo();
+    renderTienda();
+    renderFusion();
+  }
+
+  // ============= ACCIONES =============
+  function toast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  function splitPayment(amount) {
+    state.pool += Math.floor(amount * 0.7);
+    state.devWallet += Math.floor(amount * 0.3);
+    state.volume += amount;
+  }
+
+  async function claim() {
+    const p = Math.floor(pendingBTPLive());
+    if (p < 1) return;
+    const realPayout = Math.min(p, state.pool);
+    state.pool -= realPayout;
+    state.balance += realPayout;
+    state.totalEarned += realPayout;
+    state.claimedTotal += realPayout;
+    state.lastClaim = Date.now();
+    await saveState(); await saveGlobals();
+    renderAll();
+    toast(`+${fmt(realPayout)} $BTP cosechados 🤑`);
+  }
+
+  // ============= ABRIR SOBRE =============
+  function pickFromPack(pack) {
+    const roll = Math.random() * 100;
+    let acc = 0;
+    for (const p of pack.probs) {
+      acc += p.pct;
+      if (roll <= acc) return p.id;
+    }
+    return pack.probs[0].id;
+  }
+
+  async function openPack(packId) {
+    const pack = PACKS.find(p => p.id === packId);
+    if (!pack) return;
+    if (state.balance < pack.price) { toast('SIN FONDOS'); return; }
+
+    // Cobrar
+    state.balance -= pack.price;
+    state.totalSpent += pack.price;
+    splitPayment(pack.price);
+
+    // Decidir resultado
+    const wonId = pickFromPack(pack);
+
+    // Verificar límite del toro ganado
+    if (countOwned(wonId) >= maxCopies(wonId)) {
+      // Compensar con BTP
+      const compensation = Math.floor(TOROS[wonId].income * 30); // 30 días de ingreso
+      state.balance += compensation;
+      toast(`Límite alcanzado para ${TOROS[wonId].name}. Recibes ${fmt(compensation)} BTP como compensación`);
+      await saveState(); await saveGlobals();
+      renderAll();
+      return;
+    }
+
+    state.owned.push({ id: wonId, fedUntil: Date.now() + 24*3600*1000 });
+    await saveState(); await saveGlobals();
+    renderSaldo();
+    showPackOpening(pack, wonId);
+  }
+
+  function showPackOpening(pack, wonId) {
+    const modal = document.getElementById('pack-modal');
+    const stage = document.getElementById('pack-stage');
+    const visual = document.getElementById('pack-visual');
+    const revealName = document.getElementById('reveal-name');
+    const revealRarity = document.getElementById('reveal-rarity');
+    const revealStats = document.getElementById('reveal-stats');
+    const closeBtn = document.getElementById('pack-close');
+
+    revealName.style.display = 'none';
+    revealRarity.style.display = 'none';
+    revealStats.style.display = 'none';
+    closeBtn.style.display = 'none';
+    visual.classList.remove('pack-shake', 'pack-explode');
+    visual.style.opacity = '1';
+
+    // Etapa 1: sobre (imagen real del sobre)
+    stage.textContent = currentLang === 'es' ? '1. ELIGE TU SOBRE' : '1. CHOOSE YOUR PACK';
+    visual.innerHTML = `<img src="${pack.image}" alt="${pack.name}" onerror="this.outerHTML='📦'" />`;
+    visual.style.filter = `drop-shadow(0 0 30px ${pack.glow})`;
+    modal.classList.add('show');
+
+    // Etapa 2: ilumina (después de 800ms)
+    setTimeout(() => {
+      stage.textContent = currentLang === 'es' ? '2. EL SOBRE SE ILUMINA' : '2. PACK IS GLOWING';
+      visual.classList.add('pack-shake');
+      visual.style.filter = `drop-shadow(0 0 60px ${pack.glow}) brightness(1.5)`;
+    }, 800);
+
+    // Etapa 3: se abre (1600ms)
+    setTimeout(() => {
+      stage.textContent = currentLang === 'es' ? '3. EL SOBRE SE ABRE' : '3. PACK OPENS';
+      visual.classList.remove('pack-shake');
+      visual.classList.add('pack-explode');
+    }, 1600);
+
+    // Etapa 4: luz revela (2400ms)
+    setTimeout(() => {
+      stage.textContent = currentLang === 'es' ? '4. LA LUZ REVELA TU TORO' : '4. LIGHT REVEALS YOUR BULL';
+      visual.style.opacity = '0';
+    }, 2400);
+
+    // Etapa 5: toro obtenido (2900ms)
+    setTimeout(() => {
+      const toro = TOROS[wonId];
+      stage.textContent = currentLang === 'es' ? '5. ¡TORO OBTENIDO!' : '5. BULL OBTAINED!';
+      visual.classList.remove('pack-explode');
+      visual.style.animation = 'revealSpin 0.8s ease';
+      visual.style.opacity = '1';
+      visual.innerHTML = `<img src="${toro.image}" alt="${toro.name}" onerror="this.outerHTML='${toro.emoji}'" />`;
+      visual.style.filter = `drop-shadow(0 0 40px var(--${toro.color}))`;
+
+      revealName.textContent = toro.name;
+      revealName.style.color = `var(--${toro.color})`;
+      revealName.style.setProperty('--reveal-color', `var(--${toro.color})`);
+      revealName.style.display = 'block';
+
+      revealRarity.textContent = toro.rarity;
+      revealRarity.style.background = `var(--${toro.color})`;
+      revealRarity.style.display = 'inline-block';
+
+      revealStats.innerHTML = `<b>${fmt(toro.income)} BTP${t('day_short')}</b><br><span style="font-size:11px;color:var(--gold-pale);font-style:italic">"${toro.desc}"</span>`;
+      revealStats.style.display = 'block';
+
+      closeBtn.style.display = 'inline-block';
+    }, 2900);
+  }
+
+  document.getElementById('pack-close').addEventListener('click', () => {
+    document.getElementById('pack-modal').classList.remove('show');
+    renderAll();
+  });
+
+  // ============= FUSIÓN =============
+  async function fuseToro(fromId) {
+    const fusion = FUSIONES.find(f => f.from === fromId);
+    if (!fusion) return;
+    const have = countOwned(fromId);
+    if (have < fusion.qty) { toast('No tienes suficientes toros'); return; }
+    if (state.balance < fusion.cost) { toast('SIN FONDOS'); return; }
+    if (countOwned(fusion.to) >= maxCopies(fusion.to)) { toast('LÍMITE de toro destino alcanzado'); return; }
+
+    // Cobrar
+    state.balance -= fusion.cost;
+    state.totalSpent += fusion.cost;
+    splitPayment(fusion.cost);
+
+    // Remover N toros del tipo origen
+    let removed = 0;
+    state.owned = state.owned.filter(o => {
+      if (o.id === fromId && removed < fusion.qty) {
+        removed++;
+        return false;
+      }
+      return true;
+    });
+
+    // Añadir el nuevo
+    state.owned.push({ id: fusion.to, fedUntil: Date.now() + 24*3600*1000 });
+    await saveState(); await saveGlobals();
+    renderAll();
+    toast(`⚡ Fusión exitosa: ${TOROS[fusion.to].name}`);
+  }
+
+  // ============= ALIMENTOS =============
+  async function buyFood(type, qty) {
+    const f = FOOD[type];
+    const total = f.cost * qty;
+    if (state.balance < total) { toast('SIN FONDOS'); return; }
+    state.balance -= total;
+    state.totalSpent += total;
+    splitPayment(total);
+    state.inventory[type] += qty;
+    await saveState(); await saveGlobals();
+    renderAll();
+    toast(`+${qty} ${f.icon} ${f.name}`);
+  }
+
+  async function feedToro(idx, foodType) {
+    if (state.inventory[foodType] < 1) return;
+    state.inventory[foodType]--;
+    const f = FOOD[foodType];
+    const toro = state.owned[idx];
+    const now = Date.now();
+    const currentRemaining = Math.max(toro.fedUntil - now, 0);
+    const addMs = f.feedHours * 3600 * 1000;
+    toro.fedUntil = now + Math.min(currentRemaining + addMs, 24 * 3600 * 1000);
+    await saveState();
+    renderAll();
+    toast(`${f.icon} ${TOROS[toro.id].name} alimentado`);
+  }
+
+  // ============= RANKING =============
+  async function saveScore() {
+    const name = document.getElementById('player-name').value.trim().slice(0, 20);
+    if (!name) { toast('ESCRIBE TU NOMBRE'); return; }
+    state.playerName = name;
+    await saveState();
+    renderSaldo();
+    try {
+      const key = 'rank:' + name.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 30);
+      const score = state.totalEarned;
+      const existing = await Store.get(key, true).catch(() => null);
+      const prev = existing ? JSON.parse(existing.value).score : 0;
+      if (score > prev) {
+        await Store.set(key, JSON.stringify({ name, score, ts: Date.now() }), true);
+        toast('🏆 ¡PUBLICADO!');
+      } else {
+        toast('AÚN NO SUPERAS TU MEJOR');
+      }
+    } catch(e) { toast('ERROR'); }
+    renderLeaderboard();
+  }
+
+  // ============= INVITACIONES =============
+  function renderInvite() {
+    document.getElementById('invite-code').textContent = state.inviteCode || generateInviteCode();
+    document.getElementById('stat-friends').textContent = state.friends.length;
+    document.getElementById('stat-friends-earned').textContent = fmt(state.friendsEarned);
+
+    const list = document.getElementById('friends-list-content');
+    if (!state.friends.length) {
+      list.innerHTML = `<div style="text-align:center;padding:18px;color:var(--dim);font-family:JetBrains Mono;font-size:11px">${t('no_friends_yet')}</div>`;
+    } else {
+      list.innerHTML = '';
+      state.friends.forEach(f => {
+        const row = document.createElement('div');
+        row.className = 'friend-row';
+        const date = new Date(f.date).toLocaleDateString(currentLang === 'es' ? 'es-ES' : 'en-US', { day:'2-digit', month:'short' });
+        row.innerHTML = `<span class="friend-name">🐂 ${escapeHtml(f.name)} · ${date}</span><span class="friend-earned">+50 BTP</span>`;
+        list.appendChild(row);
+      });
+    }
+  }
+
+  function inviteLink() {
+    return `https://bulltoken.app/?ref=${state.inviteCode}`;
+  }
+
+  async function copyInviteCode() {
+    try {
+      await navigator.clipboard.writeText(state.inviteCode);
+      toast(currentLang === 'es' ? '📋 ¡Código copiado!' : '📋 Code copied!');
+    } catch(e) {
+      toast(state.inviteCode);
+    }
+  }
+
+  function shareVia(platform) {
+    const msg = `${t('invite_msg')} ${state.inviteCode}`;
+    const link = inviteLink();
+    const full = encodeURIComponent(msg + ' ' + link);
+    let url = '';
+    if (platform === 'whatsapp') url = `https://wa.me/?text=${full}`;
+    else if (platform === 'telegram') url = `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(msg)}`;
+    else if (platform === 'twitter') url = `https://twitter.com/intent/tweet?text=${full}`;
+    else if (platform === 'copy') { copyInviteLink(); return; }
+    window.open(url, '_blank');
+  }
+
+  async function copyInviteLink() {
+    try {
+      await navigator.clipboard.writeText(inviteLink());
+      toast(currentLang === 'es' ? '📋 ¡Link copiado!' : '📋 Link copied!');
+    } catch(e) { toast(inviteLink()); }
+  }
+
+  async function redeemCode() {
+    const input = document.getElementById('redeem-input');
+    const code = input.value.trim().toUpperCase();
+    if (!code) { toast(currentLang === 'es' ? 'Ingresa un código' : 'Enter a code'); return; }
+    if (state.redeemedCode) {
+      toast(currentLang === 'es' ? 'Ya canjeaste un código' : 'You already redeemed a code');
+      return;
+    }
+    if (code === state.inviteCode) {
+      toast(currentLang === 'es' ? 'No puedes usar tu propio código' : "Can't use your own code");
+      return;
+    }
+    // Validar formato
+    if (!/^BTP[A-Z2-9]{5}$/.test(code)) {
+      toast(currentLang === 'es' ? 'Código inválido' : 'Invalid code');
+      return;
+    }
+    // Acreditar al invitado (25 BTP) y registrar al invitador globalmente
+    state.redeemedCode = true;
+    state.balance += 25;
+    state.totalEarned += 25;
+    // Registrar para que el invitador reciba sus 50 BTP (vía storage compartido)
+    try {
+      const refKey = 'ref:' + code;
+      const existing = await Store.get(refKey, true).catch(() => null);
+      const refData = existing ? JSON.parse(existing.value) : { code, invitees: [] };
+      refData.invitees.push({ name: state.playerName, date: Date.now() });
+      await Store.set(refKey, JSON.stringify(refData), true);
+    } catch(e) {}
+    input.value = '';
+    await saveState();
+    renderAll();
+    toast(currentLang === 'es' ? '🎉 ¡+25 BTP de bienvenida!' : '🎉 +25 BTP welcome bonus!');
+  }
+
+  // Revisar si alguien usó mi código (cobrar 50 BTP por cada nuevo invitado)
+  async function checkReferrals() {
+    if (!state.inviteCode) return;
+    try {
+      const refKey = 'ref:' + state.inviteCode;
+      const existing = await Store.get(refKey, true).catch(() => null);
+      if (!existing) return;
+      const refData = JSON.parse(existing.value);
+      const knownNames = state.friends.map(f => f.name + f.date);
+      let newOnes = 0;
+      for (const inv of (refData.invitees || [])) {
+        const key = inv.name + inv.date;
+        if (!state.friends.some(f => (f.name + f.date) === key)) {
+          state.friends.push({ name: inv.name, date: inv.date });
+          state.balance += 50;
+          state.totalEarned += 50;
+          state.friendsEarned += 50;
+          newOnes++;
+        }
+      }
+      if (newOnes > 0) {
+        await saveState();
+        renderAll();
+        toast(currentLang === 'es' ? `🎉 +${newOnes*50} BTP (${newOnes} amigo${newOnes>1?'s':''} se unió)` : `🎉 +${newOnes*50} BTP (${newOnes} friend${newOnes>1?'s':''} joined)`);
+      }
+    } catch(e) {}
+  }
+
+  // ============= SWAP (nativo de World App) =============
+  const BTP_CONTRACT = '0x1b2e56Ff81a4eBdAB731e029ab71E950db76B376';
+  const WLD_CONTRACT = '0x2cFc85d8E48F8EAB294be644d9E25C3030863003';
+  let swapDirection = { from: 'WLD', to: 'BTP' };
+
+  function renderSwap() {
+    // Resalta el par seleccionado
+    document.querySelectorAll('.swap-pair-btn').forEach(b => {
+      const active = b.dataset.from === swapDirection.from && b.dataset.to === swapDirection.to;
+      b.style.outline = active ? '3px solid var(--gold-bright)' : 'none';
+      b.style.transform = active ? 'scale(1.03)' : 'scale(1)';
+    });
+  }
+
+  function openWorldSwap() {
+    const fromToken = swapDirection.from === 'BTP' ? BTP_CONTRACT : WLD_CONTRACT;
+    const toToken = swapDirection.to === 'BTP' ? BTP_CONTRACT : WLD_CONTRACT;
+
+    // Si estamos dentro de World App, abrimos su swap nativo (deep link)
+    // World App reconoce este formato de URL para abrir el swap con tokens precargados
+    const worldSwapUrl = `https://worldcoin.org/mini-app?app_id=app_a4f7f3e62c1de0b9490a5260cb390b56&path=/swap?fromToken=${fromToken}%26toToken=${toToken}`;
+
+    // Deep link directo al swap de World App
+    const deepLink = `worldapp://swap?inputToken=${fromToken}&outputToken=${toToken}`;
+
+    try {
+      // Intentar abrir el swap nativo
+      window.location.href = deepLink;
+      // Fallback: si no abre en 800ms, mostrar instrucción
+      setTimeout(() => {
+        toast(currentLang === 'es'
+          ? 'Abre el Swap desde World App'
+          : 'Open Swap from World App');
+      }, 800);
+    } catch(e) {
+      toast(currentLang === 'es' ? 'Abre esta app dentro de World App' : 'Open this app inside World App');
+    }
+  }
+
+  async function copyBtpContract() {
+    try {
+      await navigator.clipboard.writeText(BTP_CONTRACT);
+      toast(currentLang === 'es' ? '📋 ¡Contrato copiado!' : '📋 Contract copied!');
+    } catch(e) {
+      toast(BTP_CONTRACT);
+    }
+  }
+
+  // ============= WORLD ID + BALANCE REAL =============
+  const BTP_ADDR = '0x1b2e56Ff81a4eBdAB731e029ab71E950db76B376';
+  const WLD_ADDR = '0x2cFc85d8E48F8EAB294be644d9E25C3030863003';
+  const WORLD_RPC = 'https://worldchain-mainnet.g.alchemy.com/public';
+  const ERC20_ABI = ['function balanceOf(address) view returns (uint256)', 'function decimals() view returns (uint8)'];
+
+  // Verificación con World ID (obligatoria para entrar)
+  async function verifyWorldID() {
+    const btn = document.getElementById('verify-btn');
+    const btnText = document.getElementById('verify-btn-text');
+    const status = document.getElementById('verify-status');
+    const mk = window._MiniKit || window.MiniKit;
+
+    btn.disabled = true;
+    btnText.textContent = currentLang === 'es' ? '⏳ Verificando...' : '⏳ Verifying...';
+
+    // Si no está dentro de World App, permitir entrar en modo demo (para pruebas en navegador)
+    if (!mk || !(mk.isInstalled && mk.isInstalled())) {
+      status.innerHTML = currentLang === 'es'
+        ? '⚠ Abre dentro de World App para verificar.<br>Entrando en modo demo...'
+        : '⚠ Open inside World App to verify.<br>Entering demo mode...';
+      setTimeout(() => enterGame(false), 1800);
+      return;
+    }
+
+    try {
+      // 1. Verificación World ID (proof of personhood)
+      let verified = false;
+      try {
+        const verifyResult = await mk.commandsAsync.verify({
+          action: 'verify-user',
+          verification_level: 'orb'
+        });
+        const vp = verifyResult?.finalPayload || verifyResult?.data || verifyResult;
+        if (vp && vp.status !== 'error' && !vp.error_code) verified = true;
+      } catch(ve) {
+        // Si verify falla o no está configurada la acción, intentar walletAuth como respaldo
+        console.log('verify error:', ve.message);
+      }
+
+      // 2. Conectar wallet (walletAuth)
+      const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+      const nonce = Array.from({length:16}, () => chars[Math.floor(Math.random()*chars.length)]).join('');
+      const result = await mk.walletAuth({ nonce, statement: 'Bienvenido a BullToken Prime' });
+      const payload = result?.finalPayload || result?.data || result;
+      state.walletAddress = payload?.address || mk.walletAddress || '';
+      state.walletConnected = !!state.walletAddress;
+      state.verified = verified || state.walletConnected;
+
+      await saveState();
+      status.textContent = currentLang === 'es' ? '✓ ¡Verificado!' : '✓ Verified!';
+      setTimeout(() => enterGame(true), 800);
+    } catch(e) {
+      status.innerHTML = (currentLang === 'es' ? 'Error: ' : 'Error: ') + (e.message || '').slice(0, 40);
+      btn.disabled = false;
+      btnText.textContent = currentLang === 'es' ? '🌍 REINTENTAR' : '🌍 RETRY';
+    }
+  }
+
+  // Entrar al juego (ocultar bienvenida)
+  function enterGame(verified) {
+    document.getElementById('welcome-screen').style.display = 'none';
+    document.getElementById('app-wrapper').style.display = 'block';
+    state.verified = verified;
+    saveState();
+    updateVerifiedBadge();
+    if (state.walletAddress) {
+      const short = state.walletAddress.slice(0,6) + '...' + state.walletAddress.slice(-4);
+      document.getElementById('wb-addr').textContent = short;
+      fetchWalletBalance();
+    } else {
+      document.getElementById('wb-addr').textContent = currentLang === 'es' ? 'modo demo' : 'demo mode';
+      document.getElementById('wallet-balance').textContent = '—';
+    }
+  }
+
+  function updateVerifiedBadge() {
+    // Cambia el monedero del header a "verificado" si aplica
+    const walletChip = document.querySelector('.wallet-chip-addr');
+    if (walletChip && state.walletAddress) {
+      walletChip.textContent = state.walletAddress.slice(0,6) + '...' + state.walletAddress.slice(-4);
+    }
+  }
+
+  // Leer balance REAL de BTP en la wallet del usuario (on-chain)
+  async function fetchWalletBalance() {
+    if (!state.walletAddress) return;
+    const el = document.getElementById('wallet-balance');
+    el.textContent = '...';
+    try {
+      const provider = new ethers.JsonRpcProvider(WORLD_RPC);
+      const btp = new ethers.Contract(BTP_ADDR, ERC20_ABI, provider);
+      const raw = await btp.balanceOf(state.walletAddress);
+      const bal = Number(ethers.formatUnits(raw, 18));
+      el.textContent = fmt(Math.floor(bal)) + ' BTP';
+    } catch(e) {
+      console.log('balance error:', e.message);
+      el.textContent = currentLang === 'es' ? 'error' : 'error';
+    }
+  }
+
+  // ============= NAVEGACIÓN =============
+  document.querySelectorAll('.nav-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('view-' + btn.dataset.view).classList.add('active');
+      if (btn.dataset.view === 'amigos') { checkReferrals(); renderInvite(); }
+      if (btn.dataset.view === 'swap') renderSwap();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  document.querySelectorAll('.sub-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.sub-tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.sub-content').forEach(c => c.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('sub-' + tab.dataset.sub).classList.add('active');
+      if (tab.dataset.sub === 'clasif') renderLeaderboard();
+    });
+  });
+
+  document.getElementById('cosecha-btn').addEventListener('click', claim);
+  document.getElementById('save-score').addEventListener('click', saveScore);
+  document.getElementById('btn-buy-food').addEventListener('click', () => {
+    const sh = document.getElementById('food-shop');
+    sh.style.display = sh.style.display === 'none' ? 'block' : 'none';
+  });
+  document.querySelectorAll('.food-btn').forEach(b => {
+    b.addEventListener('click', () => buyFood(b.dataset.food, +b.dataset.qty));
+  });
+
+  document.getElementById('lang-btn').addEventListener('click', toggleLang);
+
+  // Invitar
+  document.getElementById('invite-code-box').addEventListener('click', copyInviteCode);
+  document.getElementById('share-whatsapp').addEventListener('click', () => shareVia('whatsapp'));
+  document.getElementById('share-telegram').addEventListener('click', () => shareVia('telegram'));
+  document.getElementById('share-twitter').addEventListener('click', () => shareVia('twitter'));
+  document.getElementById('share-copy').addEventListener('click', () => shareVia('copy'));
+  document.getElementById('redeem-btn').addEventListener('click', redeemCode);
+
+  // Swap (nativo World App)
+  document.querySelectorAll('.swap-pair-btn').forEach(b => {
+    b.addEventListener('click', () => {
+      swapDirection = { from: b.dataset.from, to: b.dataset.to };
+      renderSwap();
+    });
+  });
+  document.getElementById('open-swap-btn').addEventListener('click', openWorldSwap);
+  document.getElementById('copy-btp-contract').addEventListener('click', copyBtpContract);
+
+  // World ID / bienvenida
+  document.getElementById('verify-btn').addEventListener('click', verifyWorldID);
+  document.getElementById('wb-refresh').addEventListener('click', fetchWalletBalance);
+
+  // ============= INIT =============
+  (async function init() {
+    await loadLang();
+    await loadState();
+    await loadGlobals();
+    // Generar código de invitación si no existe
+    if (!state.inviteCode) {
+      state.inviteCode = generateInviteCode();
+      await saveState();
+    }
+    applyI18n();
+    renderAll();
+    renderInvite();
+    checkReferrals();
+
+    // Si ya se verificó antes (en esta sesión/dispositivo), entrar directo
+    if (state.verified || state.walletAddress) {
+      enterGame(state.verified);
+    }
+    // Si no, la pantalla de bienvenida queda visible esperando verificación
+    setInterval(() => { renderCosecha(); }, 100);
+    setInterval(() => {
+      const el = document.getElementById('cosecha-amount');
+      el.classList.remove('tick');
+      void el.offsetWidth;
+      el.classList.add('tick');
+    }, 1000);
+    setInterval(() => {
+      renderStats();
+      renderEstablo();
+    }, 15000);
+    // Revisar referidos cada 30s
+    setInterval(checkReferrals, 30000);
+
+    // Auto-guardado cada 20 segundos (red de seguridad)
+    setInterval(() => { saveState(); }, 20000);
+
+    // Guardar al cerrar/minimizar la app (crítico para no perder progreso)
+    window.addEventListener('beforeunload', () => { saveState(); });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') saveState();
+    });
+  })();
+</script>
+
+</body>
+</html>
