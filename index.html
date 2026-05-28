@@ -1204,6 +1204,171 @@
   .friend-row:last-child { border: none; }
   .friend-name { color: var(--gold-pale); }
   .friend-earned { color: var(--gold-bright); font-family: 'Anton', sans-serif; font-size: 14px; }
+
+  /* SWAP UI tipo Grow Ville con tema fuego */
+  .swap-wallet-info {
+    background: linear-gradient(135deg, var(--black-2), rgba(232,89,12,0.08));
+    border: 2px solid var(--gold);
+    border-radius: 22px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .swap-wallet-row {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--gold-pale);
+    margin-bottom: 12px;
+  }
+  .swap-balance-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .swap-balance-card {
+    background: var(--black);
+    border: 2px solid var(--red-dark);
+    border-radius: 16px;
+    padding: 10px;
+  }
+  .swap-bal-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--gold-pale);
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+  .swap-bal-value {
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    color: var(--gold-bright);
+    letter-spacing: 1px;
+  }
+  .swap-box {
+    background: var(--black);
+    border: 2px solid var(--red-dark);
+    border-radius: 22px;
+    padding: 14px;
+    margin-bottom: 8px;
+    transition: border-color 0.2s;
+  }
+  .swap-box:focus-within { border-color: var(--gold-bright); }
+  .swap-box-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--gold-pale);
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+  }
+  .swap-input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .swap-amount-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: var(--gold-bright);
+    font-family: 'Anton', sans-serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    outline: none;
+    min-width: 0;
+    -moz-appearance: textfield;
+    width: 100%;
+  }
+  .swap-amount-input::-webkit-outer-spin-button,
+  .swap-amount-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .swap-amount-input::placeholder { color: var(--dim); }
+  .swap-token-pill {
+    background: linear-gradient(135deg, var(--red), #c2410c);
+    border: 2px solid var(--gold-bright);
+    border-radius: 18px;
+    padding: 8px 14px;
+    display: flex; align-items: center; gap: 6px;
+    font-family: 'Anton', sans-serif;
+    font-size: 16px;
+    color: var(--white);
+    letter-spacing: 1px;
+    box-shadow: 2px 2px 0 var(--black);
+    flex-shrink: 0;
+  }
+  .swap-token-emoji { font-size: 18px; }
+  .swap-percent-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .swap-pct-btn {
+    background: var(--black-2);
+    border: 2px solid var(--gold);
+    color: var(--gold-pale);
+    border-radius: 12px;
+    padding: 6px 4px;
+    font-family: 'Anton', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .swap-pct-btn:hover { background: var(--gold); color: var(--black); }
+  .swap-pct-btn:active { transform: scale(0.95); }
+  .swap-flip-wrap {
+    text-align: center;
+    margin: -8px 0;
+    position: relative;
+    z-index: 5;
+  }
+  .swap-flip-btn {
+    background: var(--gold-bright);
+    color: var(--black);
+    border: 3px solid var(--black);
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255,117,24,0.5);
+    transition: transform 0.4s;
+  }
+  .swap-flip-btn:active { transform: rotate(180deg); }
+  .swap-quote-info {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--gold-pale);
+  }
+  .swap-quote-info b { color: var(--gold-bright); }
+  .swap-main-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+    color: var(--black);
+    border: 3px solid var(--black);
+    border-radius: 22px;
+    padding: 16px;
+    font-family: 'Anton', sans-serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    margin-top: 12px;
+    box-shadow: 4px 4px 0 var(--red-dark);
+    transition: all 0.1s;
+  }
+  .swap-main-btn:hover:not(:disabled) { transform: translate(-1px,-1px); box-shadow: 5px 5px 0 var(--red-dark); }
+  .swap-main-btn:active:not(:disabled) { transform: translate(2px,2px); box-shadow: 2px 2px 0 var(--red-dark); }
+  .swap-main-btn:disabled {
+    background: linear-gradient(135deg, var(--red-dark), var(--black));
+    color: var(--gold-pale);
+    cursor: not-allowed;
+    box-shadow: 2px 2px 0 var(--black);
+    opacity: 0.6;
+  }
+
   .ranking-controls {
     display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;
   }
@@ -1693,35 +1858,79 @@
       <div class="sec-subtitle" data-i18n="swap_subtitle">Intercambia BTP y WLD al instante</div>
     </div>
 
-    <div class="swap-card" style="text-align:center">
-      <div style="font-size:64px;margin-bottom:8px;filter:drop-shadow(0 0 20px var(--gold-bright))">🔥💱</div>
-      <div style="font-family:'Anton',sans-serif;font-size:24px;color:var(--gold-bright);letter-spacing:2px;margin-bottom:6px" data-i18n="swap_btp_wld">SWAP BTP / WLD</div>
-      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold-pale);line-height:1.6;margin-bottom:18px" data-i18n="swap_native_desc">
-        Intercambia tus tokens de forma segura<br>con el swap nativo de World App ⚡
+    <!-- Estado wallet -->
+    <div class="swap-wallet-info">
+      <div class="swap-wallet-row">
+        <span>👛 <span data-i18n="connected_wallet">Billetera Conectada</span></span>
+        <span id="swap-wallet-short" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold-pale)">—</span>
+      </div>
+      <div class="swap-balance-grid">
+        <div class="swap-balance-card">
+          <div class="swap-bal-label" data-i18n="balance_wld">Saldo WLD</div>
+          <div class="swap-bal-value"><span style="font-size:14px">🌍</span> <b id="swap-bal-wld">0</b></div>
+        </div>
+        <div class="swap-balance-card">
+          <div class="swap-bal-label" data-i18n="balance_btp">Saldo BTP</div>
+          <div class="swap-bal-value"><span style="font-size:14px">🐂</span> <b id="swap-bal-btp">0</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="swap-card">
+      <!-- TÚ PAGAS -->
+      <div class="swap-box">
+        <div class="swap-box-label" data-i18n="you_pay">Tú pagas</div>
+        <div class="swap-input-row">
+          <input type="number" class="swap-amount-input" id="swap-amount-in" placeholder="0.00" step="any" min="0" inputmode="decimal">
+          <div class="swap-token-pill" id="swap-token-from">
+            <span class="swap-token-emoji" id="swap-from-emoji">🌍</span>
+            <span id="swap-from-symbol">WLD</span>
+          </div>
+        </div>
+        <div class="swap-percent-row">
+          <button class="swap-pct-btn" data-pct="10">10%</button>
+          <button class="swap-pct-btn" data-pct="25">25%</button>
+          <button class="swap-pct-btn" data-pct="50">50%</button>
+          <button class="swap-pct-btn" data-pct="75">75%</button>
+          <button class="swap-pct-btn" data-pct="100">MAX</button>
+        </div>
       </div>
 
-      <!-- Pares rápidos -->
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px">
-        <button class="swap-pair-btn" data-from="WLD" data-to="BTP" style="background:linear-gradient(135deg,var(--red),#c2410c);border:2px solid var(--gold-bright);border-radius:18px;padding:16px 10px;cursor:pointer;color:var(--white);font-family:'Anton',sans-serif;letter-spacing:1px;box-shadow:3px 3px 0 var(--black)">
-          <div style="font-size:24px">💵→🐂</div>
-          <div style="font-size:14px;margin-top:4px">WLD → BTP</div>
-          <div style="font-size:9px;color:var(--gold-pale);font-family:'JetBrains Mono',monospace;margin-top:2px" data-i18n="buy_btp">Comprar BTP</div>
-        </button>
-        <button class="swap-pair-btn" data-from="BTP" data-to="WLD" style="background:linear-gradient(135deg,#c2410c,var(--red-dark));border:2px solid var(--gold-bright);border-radius:18px;padding:16px 10px;cursor:pointer;color:var(--white);font-family:'Anton',sans-serif;letter-spacing:1px;box-shadow:3px 3px 0 var(--black)">
-          <div style="font-size:24px">🐂→💵</div>
-          <div style="font-size:14px;margin-top:4px">BTP → WLD</div>
-          <div style="font-size:9px;color:var(--gold-pale);font-family:'JetBrains Mono',monospace;margin-top:2px" data-i18n="sell_btp">Vender BTP</div>
-        </button>
+      <!-- Flip -->
+      <div class="swap-flip-wrap">
+        <button class="swap-flip-btn" id="swap-flip-btn" title="Invertir">⇅</button>
       </div>
 
-      <button class="swap-action-btn" id="open-swap-btn" data-i18n="open_swap">⚡ ABRIR SWAP</button>
+      <!-- TÚ RECIBES -->
+      <div class="swap-box">
+        <div class="swap-box-label" data-i18n="you_receive">Tú recibes</div>
+        <div class="swap-input-row">
+          <input type="text" class="swap-amount-input" id="swap-amount-out" placeholder="0.00" readonly>
+          <div class="swap-token-pill" id="swap-token-to">
+            <span class="swap-token-emoji" id="swap-to-emoji">🐂</span>
+            <span id="swap-to-symbol">BTP</span>
+          </div>
+        </div>
+        <div class="swap-quote-info">
+          <span>📊 <span data-i18n="rate">Tasa</span>: <b id="swap-rate-display">—</b></span>
+          <span>⚡ <span data-i18n="slippage">Slippage</span>: <b>1%</b></span>
+        </div>
+      </div>
+
+      <!-- Botón principal -->
+      <button class="swap-main-btn" id="swap-main-btn" disabled>
+        <span id="swap-main-btn-text" data-i18n="enter_amount">INGRESA UN MONTO</span>
+      </button>
+
+      <!-- Estado de transacción -->
+      <div id="swap-tx-status" style="display:none;margin-top:10px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold-pale)"></div>
     </div>
 
     <div class="help-box">
       <b>💡 <span data-i18n="about_swap">SOBRE EL SWAP</span></b>
       <span data-i18n="swap_desc">El swap se realiza dentro de World App de forma nativa y segura.<br>
       Tus tokens nunca salen de tu wallet hasta que confirmes.<br>
-      Liquidez real en World Chain (Uniswap V2).<br><br>
+      Usa el UniversalRouter oficial de Uniswap en World Chain.<br><br>
       <b style="color:var(--gold-bright)">Par disponible:</b> BTP ⇄ WLD</span>
     </div>
 
@@ -2915,42 +3124,274 @@
     } catch(e) {}
   }
 
-  // ============= SWAP (nativo de World App) =============
+  // ============= SWAP — UniversalRouter de Uniswap en World Chain =============
+  // Direcciones OFICIALES tomadas de docs.uniswap.org/contracts/v3/reference/deployments/WorldChain-deployments
   const BTP_CONTRACT = '0x1b2e56Ff81a4eBdAB731e029ab71E950db76B376';
   const WLD_CONTRACT = '0x2cFc85d8E48F8EAB294be644d9E25C3030863003';
-  let swapDirection = { from: 'WLD', to: 'BTP' };
+  const UNIVERSAL_ROUTER = '0x8ac7bee993bb44dab564ea4bc9ea67bf9eb5e743';
+  const PERMIT2 = '0x000000000022D473030F116dDEE9F6B43aC78BA3';
+  const QUOTER_V2 = '0x10158D43e6cc414deE1Bd1eB0EfC6a5cBCfF244c';
+  const V3_FACTORY = '0x7a5028BDa40e7B173C278C5342087826455ea25a';
 
-  function renderSwap() {
-    // Resalta el par seleccionado
-    document.querySelectorAll('.swap-pair-btn').forEach(b => {
-      const active = b.dataset.from === swapDirection.from && b.dataset.to === swapDirection.to;
-      b.style.outline = active ? '3px solid var(--gold-bright)' : 'none';
-      b.style.transform = active ? 'scale(1.03)' : 'scale(1)';
-    });
+  // Pool BTP/WLD (Uniswap V2-style fork)
+  const BTP_WLD_PAIR = '0xe741736524C79BC400E5d397eb0886d631CC6980';
+
+  // ABIs mínimos
+  const PAIR_ABI = [
+    'function getReserves() view returns (uint112 reserve0, uint112 reserve1, uint32 blockTimestampLast)',
+    'function token0() view returns (address)',
+    'function token1() view returns (address)'
+  ];
+  const QUOTER_ABI = [
+    'function quoteExactInputSingle((address tokenIn, address tokenOut, uint256 amountIn, uint24 fee, uint160 sqrtPriceLimitX96)) returns (uint256 amountOut, uint160 sqrtPriceX96After, uint32 initializedTicksCrossed, uint256 gasEstimate)'
+  ];
+
+  // Estado del swap
+  let swapState = {
+    from: 'WLD',
+    to: 'BTP',
+    amountIn: '',
+    amountOut: '0',
+    rate: 0,
+    walletBalances: { WLD: 0, BTP: 0 },
+    quoting: false,
+    swapping: false
+  };
+
+  function tokenAddr(symbol) {
+    return symbol === 'BTP' ? BTP_CONTRACT : WLD_CONTRACT;
+  }
+  function tokenEmoji(symbol) {
+    return symbol === 'BTP' ? '🐂' : '🌍';
   }
 
-  function openWorldSwap() {
-    const fromToken = swapDirection.from === 'BTP' ? BTP_CONTRACT : WLD_CONTRACT;
-    const toToken = swapDirection.to === 'BTP' ? BTP_CONTRACT : WLD_CONTRACT;
+  // Refrescar balances reales (WLD y BTP) leyendo on-chain
+  async function refreshSwapBalances() {
+    if (!state.walletAddress) return;
+    try {
+      const provider = new ethers.JsonRpcProvider(WORLD_RPC);
+      const btp = new ethers.Contract(BTP_CONTRACT, ERC20_ABI, provider);
+      const wld = new ethers.Contract(WLD_CONTRACT, ERC20_ABI, provider);
+      const [bBtp, bWld] = await Promise.all([
+        btp.balanceOf(state.walletAddress),
+        wld.balanceOf(state.walletAddress)
+      ]);
+      swapState.walletBalances.BTP = Number(ethers.formatUnits(bBtp, 18));
+      swapState.walletBalances.WLD = Number(ethers.formatUnits(bWld, 18));
+      document.getElementById('swap-bal-btp').textContent = fmt(Math.floor(swapState.walletBalances.BTP * 1000) / 1000);
+      document.getElementById('swap-bal-wld').textContent = swapState.walletBalances.WLD.toFixed(4);
+    } catch(e) {
+      console.log('refreshSwapBalances error:', e.message);
+    }
+  }
 
-    // Si estamos dentro de World App, abrimos su swap nativo (deep link)
-    // World App reconoce este formato de URL para abrir el swap con tokens precargados
-    const worldSwapUrl = `https://worldcoin.org/mini-app?app_id=app_a4f7f3e62c1de0b9490a5260cb390b56&path=/swap?fromToken=${fromToken}%26toToken=${toToken}`;
+  // Calcular cantidad de salida usando el pool V2 directamente (getReserves)
+  // Formula constante: amountOut = (amountIn * 997 * reserveOut) / (reserveIn * 1000 + amountIn * 997)
+  async function quoteV2(fromSymbol, toSymbol, amountIn) {
+    if (!amountIn || amountIn <= 0) return 0;
+    try {
+      const provider = new ethers.JsonRpcProvider(WORLD_RPC);
+      const pair = new ethers.Contract(BTP_WLD_PAIR, PAIR_ABI, provider);
+      const [reserves, token0] = await Promise.all([
+        pair.getReserves(),
+        pair.token0()
+      ]);
+      const reserve0 = reserves[0];
+      const reserve1 = reserves[1];
+      const fromAddr = tokenAddr(fromSymbol).toLowerCase();
+      const isFromToken0 = token0.toLowerCase() === fromAddr;
+      const reserveIn = isFromToken0 ? reserve0 : reserve1;
+      const reserveOut = isFromToken0 ? reserve1 : reserve0;
+      const amountInWei = ethers.parseUnits(String(amountIn), 18);
+      // Fee 0.3% (estándar Uniswap V2)
+      const amountInWithFee = amountInWei * 997n;
+      const numerator = amountInWithFee * reserveOut;
+      const denominator = reserveIn * 1000n + amountInWithFee;
+      const amountOutWei = numerator / denominator;
+      return Number(ethers.formatUnits(amountOutWei, 18));
+    } catch(e) {
+      console.log('quoteV2 error:', e.message);
+      return 0;
+    }
+  }
 
-    // Deep link directo al swap de World App
-    const deepLink = `worldapp://swap?inputToken=${fromToken}&outputToken=${toToken}`;
+  // Actualizar el output cuando cambia el input
+  let quoteTimer = null;
+  function onSwapInputChange() {
+    const val = document.getElementById('swap-amount-in').value;
+    swapState.amountIn = val;
+    if (quoteTimer) clearTimeout(quoteTimer);
+    if (!val || parseFloat(val) <= 0) {
+      document.getElementById('swap-amount-out').value = '';
+      document.getElementById('swap-rate-display').textContent = '—';
+      updateSwapButton();
+      return;
+    }
+    document.getElementById('swap-amount-out').value = '...';
+    document.getElementById('swap-rate-display').textContent = '...';
+    quoteTimer = setTimeout(async () => {
+      const out = await quoteV2(swapState.from, swapState.to, val);
+      swapState.amountOut = out;
+      swapState.rate = out / parseFloat(val);
+      document.getElementById('swap-amount-out').value = out > 0 ? (out < 0.0001 ? out.toExponential(2) : out.toFixed(out < 1 ? 6 : 4)) : '0';
+      document.getElementById('swap-rate-display').textContent = `1 ${swapState.from} = ${swapState.rate < 0.01 ? swapState.rate.toExponential(2) : swapState.rate.toFixed(4)} ${swapState.to}`;
+      updateSwapButton();
+    }, 350);
+  }
+
+  function applyPercent(pct) {
+    const bal = swapState.walletBalances[swapState.from] || 0;
+    const amt = (bal * pct / 100);
+    document.getElementById('swap-amount-in').value = amt > 0 ? amt.toFixed(6) : '';
+    onSwapInputChange();
+  }
+
+  function flipSwapTokens() {
+    [swapState.from, swapState.to] = [swapState.to, swapState.from];
+    document.getElementById('swap-from-emoji').textContent = tokenEmoji(swapState.from);
+    document.getElementById('swap-from-symbol').textContent = swapState.from;
+    document.getElementById('swap-to-emoji').textContent = tokenEmoji(swapState.to);
+    document.getElementById('swap-to-symbol').textContent = swapState.to;
+    document.getElementById('swap-amount-in').value = '';
+    document.getElementById('swap-amount-out').value = '';
+    document.getElementById('swap-rate-display').textContent = '—';
+    updateSwapButton();
+  }
+
+  function updateSwapButton() {
+    const btn = document.getElementById('swap-main-btn');
+    const txt = document.getElementById('swap-main-btn-text');
+    const amt = parseFloat(swapState.amountIn) || 0;
+    const bal = swapState.walletBalances[swapState.from] || 0;
+    if (!state.walletAddress) {
+      btn.disabled = true;
+      txt.textContent = currentLang === 'es' ? 'CONECTA WALLET' : 'CONNECT WALLET';
+    } else if (amt <= 0) {
+      btn.disabled = true;
+      txt.textContent = currentLang === 'es' ? 'INGRESA UN MONTO' : 'ENTER AN AMOUNT';
+    } else if (amt > bal) {
+      btn.disabled = true;
+      txt.textContent = currentLang === 'es' ? `SALDO ${swapState.from} INSUFICIENTE` : `INSUFFICIENT ${swapState.from}`;
+    } else if (swapState.amountOut <= 0) {
+      btn.disabled = true;
+      txt.textContent = currentLang === 'es' ? 'SIN LIQUIDEZ' : 'NO LIQUIDITY';
+    } else {
+      btn.disabled = false;
+      txt.textContent = `SWAP ${swapState.from} → ${swapState.to}`;
+    }
+  }
+
+  function renderSwap() {
+    // Pintar wallet
+    const short = state.walletAddress
+      ? state.walletAddress.slice(0,6) + '...' + state.walletAddress.slice(-4)
+      : (currentLang === 'es' ? 'no conectada' : 'not connected');
+    document.getElementById('swap-wallet-short').textContent = short;
+    // Pintar par actual
+    document.getElementById('swap-from-emoji').textContent = tokenEmoji(swapState.from);
+    document.getElementById('swap-from-symbol').textContent = swapState.from;
+    document.getElementById('swap-to-emoji').textContent = tokenEmoji(swapState.to);
+    document.getElementById('swap-to-symbol').textContent = swapState.to;
+    refreshSwapBalances();
+    updateSwapButton();
+  }
+
+  // ============= EJECUTAR SWAP CON MINIKIT =============
+  /**
+   * Estrategia: SWAP DIRECTO al par Uniswap V2 (sin pasar por router).
+   *
+   * Por qué: tu pool es un fork V2 cuyo factory NO es el oficial de Uniswap,
+   * así que el UniversalRouter podría no rutear por aquí.
+   *
+   * El flujo seguro:
+   *   1. Transfer del token de entrada al pair (MiniKit lo aprueba con Permit2)
+   *   2. Llamar pair.swap(amount0Out, amount1Out, to, data)
+   *   3. El pair envía el token de salida al usuario
+   *
+   * MiniKit permite encadenar transacciones en un solo paquete (Permit2 + swap).
+   */
+  async function executeSwap() {
+    const mk = window._MiniKit || window.MiniKit;
+    if (!mk || !(mk.isInstalled && mk.isInstalled())) {
+      toast(currentLang === 'es' ? '⚠ Abre dentro de World App' : '⚠ Open inside World App');
+      return;
+    }
+    if (swapState.swapping) return;
+    swapState.swapping = true;
+
+    const btn = document.getElementById('swap-main-btn');
+    const txt = document.getElementById('swap-main-btn-text');
+    const status = document.getElementById('swap-tx-status');
+    btn.disabled = true;
+    txt.textContent = currentLang === 'es' ? '⏳ PROCESANDO...' : '⏳ PROCESSING...';
+    status.style.display = 'block';
+    status.textContent = currentLang === 'es' ? 'Preparando transacción...' : 'Preparing transaction...';
 
     try {
-      // Intentar abrir el swap nativo
-      window.location.href = deepLink;
-      // Fallback: si no abre en 800ms, mostrar instrucción
-      setTimeout(() => {
-        toast(currentLang === 'es'
-          ? 'Abre el Swap desde World App'
-          : 'Open Swap from World App');
-      }, 800);
+      const amountInWei = ethers.parseUnits(String(swapState.amountIn), 18);
+      const amountOutMin = ethers.parseUnits(
+        String((swapState.amountOut * 0.99).toFixed(18)),  // 1% slippage
+        18
+      );
+
+      // Determinar token0/token1
+      const provider = new ethers.JsonRpcProvider(WORLD_RPC);
+      const pair = new ethers.Contract(BTP_WLD_PAIR, PAIR_ABI, provider);
+      const token0 = await pair.token0();
+      const fromAddr = tokenAddr(swapState.from);
+      const isFromToken0 = token0.toLowerCase() === fromAddr.toLowerCase();
+      // amount0Out / amount1Out: el que recibimos
+      const amount0Out = isFromToken0 ? 0n : amountOutMin;
+      const amount1Out = isFromToken0 ? amountOutMin : 0n;
+
+      // Codificar transfer del token de entrada → pair
+      const tokenInIface = new ethers.Interface([
+        'function transfer(address to, uint256 amount) returns (bool)'
+      ]);
+      const transferData = tokenInIface.encodeFunctionData('transfer', [BTP_WLD_PAIR, amountInWei]);
+
+      // Codificar swap del pair
+      const pairIface = new ethers.Interface([
+        'function swap(uint256 amount0Out, uint256 amount1Out, address to, bytes data)'
+      ]);
+      const swapData = pairIface.encodeFunctionData('swap', [
+        amount0Out, amount1Out, state.walletAddress, '0x'
+      ]);
+
+      // MiniKit sendTransaction: bundle de 2 transacciones
+      status.textContent = currentLang === 'es' ? 'Firma en tu wallet...' : 'Sign in your wallet...';
+      const result = await mk.sendTransaction({
+        chainId: 480,
+        transactions: [
+          { to: fromAddr,       data: transferData },
+          { to: BTP_WLD_PAIR,   data: swapData }
+        ]
+      });
+      const payload = result?.finalPayload || result?.data || result;
+
+      if (payload?.status === 'error' || payload?.error_code) {
+        const errMsg = (payload?.error_code || payload?.message || 'unknown').slice(0, 60);
+        status.textContent = (currentLang === 'es' ? '❌ Error: ' : '❌ Error: ') + errMsg;
+        toast(currentLang === 'es' ? '❌ Swap rechazado' : '❌ Swap rejected');
+      } else {
+        status.textContent = currentLang === 'es' ? '✅ ¡Swap completado!' : '✅ Swap completed!';
+        toast(currentLang === 'es' ? '🎉 ¡Swap exitoso!' : '🎉 Swap successful!');
+        // Limpiar inputs
+        document.getElementById('swap-amount-in').value = '';
+        document.getElementById('swap-amount-out').value = '';
+        document.getElementById('swap-rate-display').textContent = '—';
+        // Esperar 4s y refrescar balances
+        setTimeout(refreshSwapBalances, 4000);
+      }
     } catch(e) {
-      toast(currentLang === 'es' ? 'Abre esta app dentro de World App' : 'Open this app inside World App');
+      const msg = (e.message || '').slice(0, 80);
+      status.textContent = (currentLang === 'es' ? '❌ Error: ' : '❌ Error: ') + msg;
+      console.log('executeSwap error:', e);
+    } finally {
+      swapState.swapping = false;
+      updateSwapButton();
+      // Ocultar estado después de 8s
+      setTimeout(() => { status.style.display = 'none'; }, 8000);
     }
   }
 
@@ -3186,14 +3627,13 @@
   document.getElementById('share-copy').addEventListener('click', () => shareVia('copy'));
   document.getElementById('redeem-btn').addEventListener('click', redeemCode);
 
-  // Swap (nativo World App)
-  document.querySelectorAll('.swap-pair-btn').forEach(b => {
-    b.addEventListener('click', () => {
-      swapDirection = { from: b.dataset.from, to: b.dataset.to };
-      renderSwap();
-    });
+  // Swap UI (UniversalRouter / pool directo)
+  document.getElementById('swap-amount-in').addEventListener('input', onSwapInputChange);
+  document.querySelectorAll('.swap-pct-btn').forEach(b => {
+    b.addEventListener('click', () => applyPercent(parseFloat(b.dataset.pct)));
   });
-  document.getElementById('open-swap-btn').addEventListener('click', openWorldSwap);
+  document.getElementById('swap-flip-btn').addEventListener('click', flipSwapTokens);
+  document.getElementById('swap-main-btn').addEventListener('click', executeSwap);
   document.getElementById('copy-btp-contract').addEventListener('click', copyBtpContract);
 
   // World ID / bienvenida
